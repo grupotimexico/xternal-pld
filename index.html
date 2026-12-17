@@ -12,559 +12,1127 @@
 </script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PPVLSLQ3"></script>
 <!-- Fin Google Tag Manager -->
-<meta name="theme-color" content="#232e61">
-<title>Xternall PLD — Conoce a tu cliente antes de cada operación.</title>
-<meta name="description" content="Identifica quién está detrás de tus clientes, consulta PEP y listas y evalúa su riesgo antes de operar. Conoce Xternall PLD y solicita una demo.">
-<meta property="og:title" content="Xternall PLD — Conoce a tu cliente antes de cada operación.">
-<meta property="og:description" content="Identifica quién está detrás de tus clientes, consulta PEP y listas y evalúa su riesgo antes de operar. Conoce Xternall PLD y solicita una demo.">
+<meta name="theme-color" content="#1a2965">
+<title>Sistema PLD para Actividades Vulnerables | Xternall</title>
+<meta name="description" content="Gestiona el riesgo, los expedientes de tus clientes, el Beneficiario Controlador, el monitoreo de operaciones y los avisos al SAT en un solo sistema.">
+<meta property="og:title" content="Sistema PLD para Actividades Vulnerables | Xternall">
+<meta property="og:description" content="Gestiona el riesgo, los expedientes de tus clientes, el Beneficiario Controlador, el monitoreo de operaciones y los avisos al SAT en un solo sistema.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Xternall PLD — Conoce a tu cliente antes de cada operación.">
-<meta name="twitter:description" content="Identifica quién está detrás de tus clientes, consulta PEP y listas y evalúa su riesgo antes de operar. Conoce Xternall PLD y solicita una demo.">
+<meta name="twitter:title" content="Sistema PLD para Actividades Vulnerables | Xternall">
+<meta name="twitter:description" content="Gestiona el riesgo, los expedientes de tus clientes, el Beneficiario Controlador, el monitoreo de operaciones y los avisos al SAT en un solo sistema.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/xternall-ui.css">
-<link rel="stylesheet" href="css/blocks.css">
+<link rel="preload" href="assets/fonts/dm-sans-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-700.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="css/landing.css">
+<script src="js/landing.js" defer></script>
 </head>
 <body>
 <!-- Google Tag Manager (sin JavaScript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PPVLSLQ3" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-<!-- Íconos (estilo lineal, 24px) -->
+<!-- Íconos de Lucide (licencia ISC), cuadrícula de 24 px. Uso: <svg class="ico" width="20" height="20"><use href="#i-check"/></svg> -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-arrow-circle" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm.7 5.3 4 4a1 1 0 0 1 0 1.4l-4 4a1 1 0 0 1-1.4-1.4l2.3-2.3H7.5a1 1 0 1 1 0-2h6.1l-2.3-2.3a1 1 0 0 1 1.4-1.4Z"/></symbol>
-    <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
-    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
-    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
-    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
-    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></symbol>
-    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
-    <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><path d="M3 12h18"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5"/></symbol>
-    <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>
-    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
-    <symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
-    <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
-    <symbol id="i-chevron-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7.5 10 4.5 4.5 4.5-4.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
-    <symbol id="i-dice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1" fill="currentColor"/><circle cx="16" cy="8" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="8" cy="16" r="1" fill="currentColor"/><circle cx="16" cy="16" r="1" fill="currentColor"/></symbol>
-    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
-    <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46h1.55V4.47A20.6 20.6 0 0 0 14.3 4.3c-2.25 0-3.8 1.37-3.8 3.9v2.3H8v3h2.5V21h3Z"/></symbol>
-    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
-    <symbol id="i-file-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></symbol>
-    <symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol>
-    <symbol id="i-gem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9Z"/><path d="M2 9h20M12 21 8 9l2-6M12 21l4-12-2-6"/></symbol>
-    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
-    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></symbol>
-    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></symbol>
-    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24" fill="currentColor"><path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v.4l-10 6.1L2 6.9v-.4Z"/><path d="M2 9.2V17.5A2.5 2.5 0 0 0 4.5 20h15a2.5 2.5 0 0 0 2.5-2.5V9.2l-9.5 5.8a1 1 0 0 1-1 0L2 9.2Z"/></symbol>
-    <symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></symbol>
-    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
-    <symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l3-2 3 2 2-2 2 2 3-2 3 2V2l-3 2-3-2-2 2-2-2-3 2Z"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
-    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></symbol>
-    <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 4.5 4h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></symbol>
-    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17V5H2v12h2"/><path d="M14 9h4l4 4v4h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></symbol>
-    <symbol id="i-user-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <filter id="sombra-lamina" x="-50%" y="-60%" width="210%" height="230%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="5" stdDeviation="4.5" flood-color="#2c47a8" flood-opacity=".18"/></filter>
+    <symbol id="i-badge-check" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-bell-ring" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M22 8c0-2.3-.8-4.3-2-6"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/><path d="M4 2C2.8 3.7 2 5.7 2 8"/></symbol>
+    <symbol id="i-briefcase-business" viewBox="0 0 24 24"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+    <symbol id="i-building-2" viewBox="0 0 24 24"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></symbol>
+    <symbol id="i-cable" viewBox="0 0 24 24"><path d="M17 19a1 1 0 0 1-1-1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1z"/><path d="M17 21v-2"/><path d="M19 14V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V10"/><path d="M21 21v-2"/><path d="M3 5V3"/><path d="M4 10a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2z"/><path d="M7 5V3"/></symbol>
+    <symbol id="i-calendar-clock" viewBox="0 0 24 24"><path d="M16 14v2.2l1.6 1"/><path d="M16 2v3"/><path d="M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338"/><path d="M3 9h5.859"/><path d="M8 2v3"/><circle cx="16" cy="16" r="6"/></symbol>
+    <symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M8 13h.01"/><path d="M12 13h.01"/><path d="M16 13h.01"/><path d="M8 17h.01"/><path d="M12 17h.01"/><path d="M16 17h.01"/></symbol>
+    <symbol id="i-car-front" viewBox="0 0 24 24"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"/><path d="M7 14h.01"/><path d="M17 14h.01"/><rect width="18" height="8" x="3" y="10" rx="2"/><path d="M5 18v2"/><path d="M19 18v2"/></symbol>
+    <symbol id="i-chart-no-axes-combined" viewBox="0 0 24 24"><path d="M12 16v5"/><path d="M16 14.639V21"/><path d="M20 10.656V21"/><path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"/><path d="M4 18.463V21"/><path d="M8 14.656V21"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-circle-play" viewBox="0 0 24 24"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></symbol>
+    <symbol id="i-circle-question-mark" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-clipboard-check" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+    <symbol id="i-clipboard-list" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><path d="M13.744 17.736a6 6 0 1 1-7.48-7.48"/><path d="M15 6h1v4"/><path d="m6.134 14.768.866-.5 2 3.464"/><circle cx="16" cy="8" r="6"/></symbol>
+    <symbol id="i-credit-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></symbol>
+    <symbol id="i-file-check-corner" viewBox="0 0 24 24"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m14 20 2 2 4-4"/></symbol>
+    <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="i-folder-open" viewBox="0 0 24 24"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></symbol>
+    <symbol id="i-folder-search" viewBox="0 0 24 24"><path d="M10.7 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v4.1"/><path d="m21 21-1.9-1.9"/><circle cx="17" cy="17" r="3"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5"/><rect x="3" y="7" width="18" height="4" rx="1"/></symbol>
+    <symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol>
+    <symbol id="i-id-card" viewBox="0 0 24 24"><path d="M16 10h2"/><path d="M16 14h2"/><path d="M6.17 15a3 3 0 0 1 5.66 0"/><circle cx="9" cy="11" r="2"/><rect x="2" y="5" width="20" height="14" rx="2"/></symbol>
+    <symbol id="i-key-round" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="M10 18v-7"/><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></symbol>
+    <symbol id="i-layout-list" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><path d="M14 4h7"/><path d="M14 9h7"/><path d="M14 15h7"/><path d="M14 20h7"/></symbol>
+    <symbol id="i-list-checks" viewBox="0 0 24 24"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></symbol>
+    <symbol id="i-lock-keyhole" viewBox="0 0 24 24"><circle cx="12" cy="16" r="1"/><rect x="3" y="10" width="18" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-receipt-text" viewBox="0 0 24 24"><path d="M13 16H8"/><path d="M14 8H8"/><path d="M16 12H8"/><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-scan-search" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/><path d="m16 16-1.9-1.9"/></symbol>
+    <symbol id="i-scroll-text" viewBox="0 0 24 24"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></symbol>
+    <symbol id="i-user-round-check" viewBox="0 0 24 24"><path d="M2 21a8 8 0 0 1 13.292-6"/><circle cx="10" cy="8" r="5"/><path d="m16 19 2 2 4-4"/></symbol>
+    <symbol id="i-users-round" viewBox="0 0 24 24"><path d="M18 21a8 8 0 0 0-16 0"/><circle cx="10" cy="8" r="5"/><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
   </defs>
 </svg>
 
-<a class="x-skip" href="#contenido">Ir al contenido</a>
+<main>
+  <!-- ==================== Portada y formulario ==================== -->
+  <section class="principal" id="inicio" aria-labelledby="titulo">
+    <img class="foto" src="assets/agencia.webp" alt="" width="1774" height="887" fetchpriority="high">
+    <div class="interior">
+      <div class="contenido">
+        <div class="marca"><span class="logotipo">xternall<span>.</span></span><span class="rubro">Prevención de lavado de dinero</span></div>
+        <h1 id="titulo">Sistema PLD para <span>Actividades Vulnerables</span></h1>
+        <p class="promesa">Gestiona tu cumplimiento con la nueva Ley Antilavado <strong>en un solo sistema.</strong></p>
+        <p class="descripcion">Identifica a tus clientes, detecta operaciones de riesgo y conserva la evidencia que necesitas ante una revisión de la autoridad.</p>
+        <a class="ir-demo" href="#demo">Solicitar una demo personalizada</a>
+        <ul class="funciones">
+          <li><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Enfoque Basado en Riesgos (EBR)</span></li>
+          <li><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Conocimiento del cliente (KYC)</span></li>
+          <li><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Identificación del Beneficiario Controlador</span></li>
+          <li><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Evaluación de riesgo individual</span></li>
+          <li><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Monitoreo de PEP y listas de riesgo</span></li>
+          <li><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Perfiles y monitoreo transaccional</span></li>
+          <li><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Control de umbrales y acumulaciones</span></li>
+          <li><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Límites de pago en efectivo</span></li>
+          <li><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Generación de avisos e informes al SAT</span></li>
+          <li><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Expedientes y evidencias para auditoría</span></li>
+        </ul>
+        <a class="conocer" href="#modulos"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-circle-play"/></svg>Conoce cómo funciona</a>
+      </div>
 
-<!-- BLOQUE: header (homologado con el menú de xternall.com) -->
-<header class="x-header" data-header>
-  <div class="x-container x-header__inner">
-    <a class="x-logo" href="#inicio" aria-label="Xternall PLD, inicio">
-      <img src="assets/xternall-logo.svg" alt="Xternall" width="188" height="39">
-      <span class="x-logo__tag">PLD</span>
-    </a>
-    <button class="x-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle>
-      <svg class="x-menu-btn__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-      <svg class="x-menu-btn__close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-    </button>
-    <nav class="x-nav" id="menu-principal" aria-label="Navegación principal" data-open="false">
-      <ul class="x-nav__list">
-        <li><a href="#solucion">La solución</a></li>
-        <li><a href="#como-funciona">Cómo funciona</a></li>
-        <li><a href="#actividades">Tu actividad</a></li>
-        <li><a href="#preguntas">Preguntas frecuentes</a></li>
-        <li class="x-nav__has-sub">
-          <button class="x-nav__sub-toggle" type="button" aria-expanded="false" aria-controls="sub-soluciones">Otras Soluciones<span class="x-nav__chev"><svg><use href="#i-chevron"/></svg></span></button>
-          <ul class="x-nav__sub" id="sub-soluciones">
-            <li><a href="https://xternall.com/portal-de-proveedores/">Portal de Proveedores <svg><use href="#i-arrow-circle"/></svg></a></li>
-            <li><a href="https://xternall.com/contracts/">Contracts <svg><use href="#i-arrow-circle"/></svg></a></li>
-            <li><a href="https://xternall.com/prevencion-de-riesgo-fiscal/">Prevención de Riesgo Fiscal <svg><use href="#i-arrow-circle"/></svg></a></li>
-            <li><a href="https://xternall.com/validacion-fiscal-de-proveedores-de-riesgo/">Validación Fiscal <svg><use href="#i-arrow-circle"/></svg></a></li>
-          </ul>
+      <!-- Formulario de demo → Sofía (CRM + aviso por correo). El envío está en js/landing.js -->
+      <section class="formulario" id="demo" tabindex="-1" aria-labelledby="titulo-demo">
+        <div class="captura">
+          <div class="etiqueta"><svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-calendar-days"/></svg>Demo personalizada</div>
+          <h2 id="titulo-demo">¿Tu empresa está preparada para la nueva Ley Antilavado?</h2>
+          <p class="entrada">Descubre cómo Xternall te ayuda a cumplir con las obligaciones específicas de tu actividad vulnerable.</p>
+          <form method="post">
+            <!-- Módulos elegidos en la sección "Módulos" -->
+            <div class="intereses" hidden>
+              <div><strong>Tu selección para la demo</strong><a href="#modulos">Editar</a></div>
+              <p></p>
+            </div>
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" placeholder="Tu nombre y apellido" autocomplete="name" minlength="2" maxlength="100" required>
+            </div>
+            <div class="campo">
+              <label for="correo">Correo corporativo</label>
+              <input id="correo" name="correo" type="email" placeholder="nombre@empresa.com" autocomplete="email" maxlength="150" required>
+            </div>
+            <div class="campo">
+              <label for="empresa">Empresa</label>
+              <input id="empresa" name="empresa" placeholder="Nombre de tu empresa" autocomplete="organization" minlength="2" maxlength="150" required>
+            </div>
+            <div class="campo">
+              <label for="actividad">¿Qué actividad vulnerable realizas?</label>
+              <div class="selector">
+                <select id="actividad" name="actividad" required>
+                  <option value="" disabled selected>Selecciona una opción</option>
+                  <option>Juegos y sorteos</option>
+                  <option>Tarjetas de crédito, de servicios o prepagadas</option>
+                  <option>Cheques de viajero</option>
+                  <option>Préstamos, créditos y garantías</option>
+                  <option>Desarrollo, construcción e intermediación inmobiliaria</option>
+                  <option>Comercialización de joyas, relojes y metales preciosos</option>
+                  <option>Comercialización y subasta de obras de arte</option>
+                  <option>Comercialización de vehículos</option>
+                  <option>Servicios de blindaje</option>
+                  <option>Traslado o custodia de dinero y valores</option>
+                  <option>Servicios profesionales independientes</option>
+                  <option>Servicios de fe pública</option>
+                  <option>Recepción de donativos</option>
+                  <option>Comercio exterior y servicios aduanales</option>
+                  <option>Arrendamiento de inmuebles</option>
+                  <option>Operaciones con activos virtuales</option>
+                  <option>Recursos para desarrollos inmobiliarios</option>
+                  <option>Tarjetas prepagadas y monederos</option>
+                  <option>Varias actividades</option>
+                  <option>Otra actividad</option>
+                  <option>Quiero identificar qué actividad me aplica</option>
+                </select>
+                <svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </div>
+            </div>
+            <!-- Trampa para bots: las personas no la ven; si viene llena, no se envía -->
+            <div class="trampa" aria-hidden="true"><label>Sitio web<input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <label class="permiso"><input type="checkbox" name="contacto" required>Quiero que Xternall me contacte para una demo.</label>
+            <p class="error" role="alert" hidden></p>
+            <button class="accion" type="submit">Solicitar una demo personalizada</button>
+            <p class="nota"><svg class="ico" width="14" height="14" aria-hidden="true"><use href="#i-lock-keyhole"/></svg><span>Usaremos tus datos para atender tu solicitud. <a class="legal" href="https://xternall.com/aviso-de-privacidad/" target="_blank" rel="noopener noreferrer">Aviso de privacidad</a></span></p>
+          </form>
+        </div>
+        <div class="enviado" role="status" hidden>
+          <svg class="ico" width="52" height="52" aria-hidden="true"><use href="#i-circle-check"/></svg>
+          <h2 id="titulo-enviado">Recibimos tu solicitud</h2>
+          <p>Gracias por tu interés en Xternall. Registramos <strong data-correo></strong> como correo de contacto para tu demo.</p>
+          <p class="folio" hidden>Folio de tu solicitud: <strong></strong></p>
+          <button class="accion" type="button">Registrar otra solicitud</button>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <!-- ==================== Navegación (se queda fija al bajar) ==================== -->
+  <nav class="navegacion" aria-label="Secciones de Xternall PLD">
+    <div class="ancho-pld">
+      <a class="logotipo" href="#inicio" aria-label="Xternall PLD, inicio">xternall<span>.</span></a>
+      <button class="abrir-menu" type="button" aria-controls="secciones" aria-expanded="false" aria-label="Abrir menú"><svg class="ico ico-abrir" width="24" height="24" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ico ico-cerrar" width="24" height="24" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <div class="enlaces" id="secciones">
+        <a href="#modulos">Módulos</a>
+        <a href="#actividades">Actividades</a>
+        <a href="#como-funciona">Caso práctico</a>
+        <a href="#cobertura">Controles</a>
+        <a href="#fechas">Fechas clave</a>
+        <a href="#preguntas">Preguntas frecuentes</a>
+      </div>
+      <a class="accion" href="#demo">Solicitar una demo</a>
+    </div>
+  </nav>
+
+  <!-- ==================== Módulos (los elegidos viajan con la solicitud) ==================== -->
+  <section class="modulos" id="modulos" aria-labelledby="titulo-modulos">
+    <div class="catalogo">
+      <div class="encabezado-modulos">
+        <h2 id="titulo-modulos">Tu cumplimiento PLD, <span>módulo por módulo</span></h2>
+        <p>Elige cuáles de estos cuatro módulos especializados quieres conocer en tu demo.</p>
+      </div>
+      <div class="conjunto-especial" role="group" aria-label="Módulos especializados">
+        <button class="especial opcion" type="button" aria-pressed="false" aria-labelledby="modulo-0" aria-describedby="descripcion-0">
+          <span class="visual">
+            <svg viewBox="0 0 236 144" width="236" height="144" aria-hidden="true" class="lamina">
+              <g filter="url(#sombra-lamina)">
+                <g transform="rotate(-9 115 72)">
+                  <rect x="68" y="17" width="92" height="111" rx="8" fill="#223978"/>
+                  <rect x="71" y="22" width="87" height="103" rx="5" fill="white"/>
+                  <path d="M77 119H156M77 122H156" stroke="#b9c7ec" stroke-width="1"/>
+                  <rect x="68" y="13" width="92" height="104" rx="7" fill="#455de7"/>
+                  <path d="M80 13V117" stroke="#2d44bc" stroke-width="2"/>
+                  <path d="M82 13V117" stroke="#6e83fe" stroke-width="1.2"/>
+                  <text fill="white" x="93" y="41" font-size="12" font-weight="700" letter-spacing=".6">MANUAL</text>
+                  <text fill="white" x="93" y="61" font-size="19" font-weight="700">PLD</text>
+                  <path d="M94 77H144M94 84H132M94 91H118" stroke="#a9bcff" stroke-width="3.2" stroke-linecap="round"/>
+                  <path d="M99 116V135L105 130L111 135V116Z" fill="#6be5bf"/>
+                </g>
+                <circle cx="159" cy="95" r="25" fill="white"/>
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="#6be5bf" stroke="#223978" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" x="141" y="77">
+                  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </g>
+            </svg>
+          </span>
+          <span class="seleccionar" aria-hidden="true"><svg class="ico ico-agregar" width="18" height="18" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ico ico-elegido" width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <span class="texto-modulo">
+            <span class="nombre-modulo" id="modulo-0">Manual de Políticas Internas</span>
+            <span class="detalle" id="descripcion-0">Crea un manual a la medida de tu actividad. Define responsables, procedimientos y controles.</span>
+          </span>
+        </button>
+        <button class="especial opcion" type="button" aria-pressed="false" aria-labelledby="modulo-1" aria-describedby="descripcion-1">
+          <span class="visual">
+            <svg viewBox="0 0 236 144" width="236" height="144" aria-hidden="true" class="lamina">
+              <g filter="url(#sombra-lamina)">
+                <rect x="48" y="28" width="141" height="89" rx="9" fill="#223978"/>
+                <rect x="53" y="33" width="131" height="77" rx="5" fill="white"/>
+                <path d="M53 39Q53 33 59 33H178Q184 33 184 39V46H53Z" fill="#e4ebff"/>
+                <circle cx="61" cy="39" r="2" fill="#7a92fa"/>
+                <circle cx="68" cy="39" r="2" fill="#acbcfa"/>
+                <circle cx="75" cy="39" r="2" fill="#c4cff2"/>
+                <rect x="61" y="53" width="70" height="39" rx="3" fill="#455de7"/>
+                <path d="M92 64V81L105 72.5Z" fill="white" stroke="white" stroke-linejoin="round" stroke-width="1.5"/>
+                <path d="M62 100H130" stroke="#dde5f9" stroke-width="3" stroke-linecap="round"/>
+                <path d="M62 100H101" stroke="#25b995" stroke-width="3" stroke-linecap="round"/>
+                <g>
+                  <circle cx="141" cy="56" r="4" fill="#92f0cf"/>
+                  <path d="M150 56h21" stroke="#9eafe3" stroke-width="3" stroke-linecap="round"/>
+                </g>
+                <g>
+                  <circle cx="141" cy="70" r="4" fill="#92f0cf"/>
+                  <path d="M150 70h21" stroke="#9eafe3" stroke-width="3" stroke-linecap="round"/>
+                </g>
+                <g>
+                  <circle cx="141" cy="84" r="4" fill="#92f0cf"/>
+                  <path d="M150 84h21" stroke="#9eafe3" stroke-width="3" stroke-linecap="round"/>
+                </g>
+                <path d="M35 113H202Q202 122 190 122H47Q35 122 35 113Z" fill="#536ed7"/>
+                <path d="M102 113H135L132 117H105Z" fill="#b7c9f3"/>
+                <circle cx="173" cy="100" r="29" fill="#6be5bf" stroke="white" stroke-width="3"/>
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#223978" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" x="153" y="80">
+                  <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/>
+                  <path d="M22 10v6"/>
+                  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>
+                </svg>
+              </g>
+            </svg>
+          </span>
+          <span class="seleccionar" aria-hidden="true"><svg class="ico ico-agregar" width="18" height="18" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ico ico-elegido" width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <span class="texto-modulo">
+            <span class="nombre-modulo" id="modulo-1">Capacitación anual en PLD</span>
+            <span class="detalle" id="descripcion-1">Capacita a tu equipo según sus funciones. Conserva evaluaciones, asistencia y constancias.</span>
+          </span>
+        </button>
+        <button class="especial opcion" type="button" aria-pressed="false" aria-labelledby="modulo-2" aria-describedby="descripcion-2">
+          <span class="visual">
+            <svg viewBox="0 0 236 144" width="236" height="144" aria-hidden="true" class="lamina">
+              <g filter="url(#sombra-lamina)">
+                <g transform="rotate(-5 113 70)">
+                  <rect x="53" y="15" width="120" height="113" rx="9" fill="white"/>
+                  <rect x="66" y="26" width="44" height="5" rx="2.5" fill="#223978"/>
+                  <rect x="136" y="26" width="22" height="5" rx="2.5" fill="#cdd9fb"/>
+                  <rect x="73" y="41" width="15" height="15" rx="2" fill="#b7caff"/>
+                  <rect x="90" y="41" width="15" height="15" rx="2" fill="#7f94fa"/>
+                  <rect x="107" y="41" width="15" height="15" rx="2" fill="#4f64e4"/>
+                  <rect x="124" y="41" width="15" height="15" rx="2" fill="#273d8d"/>
+                  <rect x="141" y="41" width="15" height="15" rx="2" fill="#273d8d"/>
+                  <rect x="73" y="58" width="15" height="15" rx="2" fill="#6cdbbf"/>
+                  <rect x="90" y="58" width="15" height="15" rx="2" fill="#b7caff"/>
+                  <rect x="107" y="58" width="15" height="15" rx="2" fill="#7f94fa"/>
+                  <rect x="124" y="58" width="15" height="15" rx="2" fill="#4f64e4"/>
+                  <rect x="141" y="58" width="15" height="15" rx="2" fill="#273d8d"/>
+                  <rect x="73" y="75" width="15" height="15" rx="2" fill="#a6f1da"/>
+                  <rect x="90" y="75" width="15" height="15" rx="2" fill="#6cdbbf"/>
+                  <rect x="107" y="75" width="15" height="15" rx="2" fill="#b7caff"/>
+                  <rect x="124" y="75" width="15" height="15" rx="2" fill="#7f94fa"/>
+                  <rect x="141" y="75" width="15" height="15" rx="2" fill="#4f64e4"/>
+                  <rect x="73" y="92" width="15" height="15" rx="2" fill="#a6f1da"/>
+                  <rect x="90" y="92" width="15" height="15" rx="2" fill="#a6f1da"/>
+                  <rect x="107" y="92" width="15" height="15" rx="2" fill="#6cdbbf"/>
+                  <rect x="124" y="92" width="15" height="15" rx="2" fill="#b7caff"/>
+                  <rect x="141" y="92" width="15" height="15" rx="2" fill="#7f94fa"/>
+                  <path d="M66 41V113H156" stroke="#a7b8e8" stroke-width="2" fill="none" stroke-linecap="round"/>
+                </g>
+                <g transform="rotate(-9 157 82)">
+                  <path d="M176 99L199 122" stroke="#223978" stroke-linecap="round" stroke-width="11"/>
+                  <circle cx="156" cy="81" r="28.5" fill="white" stroke="#223978" stroke-width="4"/>
+                  <path d="M137 86a19 19 0 0 1 9-18" stroke="#6be5bf" stroke-width="6" fill="none"/>
+                  <path d="M147.5 67a19 19 0 0 1 17 0" stroke="#a0b4fb" stroke-width="6" fill="none"/>
+                  <path d="M166 68a19 19 0 0 1 9 18" stroke="#455de7" stroke-width="6" fill="none"/>
+                  <path d="M153 83L168 73L159 87Z" fill="#223978"/>
+                  <circle cx="156" cy="85" r="4.5" fill="#223978"/>
+                </g>
+              </g>
+            </svg>
+          </span>
+          <span class="seleccionar" aria-hidden="true"><svg class="ico ico-agregar" width="18" height="18" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ico ico-elegido" width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <span class="texto-modulo">
+            <span class="nombre-modulo" id="modulo-2">Enfoque Basado en Riesgos (EBR)</span>
+            <span class="detalle" id="descripcion-2">Evalúa los riesgos de tu negocio y genera una matriz para decidir qué controles reforzar.</span>
+          </span>
+        </button>
+        <button class="especial opcion" type="button" aria-pressed="false" aria-labelledby="modulo-3" aria-describedby="descripcion-3">
+          <span class="visual">
+            <svg viewBox="0 0 236 144" width="236" height="144" aria-hidden="true" class="lamina">
+              <g filter="url(#sombra-lamina)">
+                <path d="M118 50V75M57 99V81Q57 75 63 75H173Q179 75 179 81V99M118 75V99" fill="none" stroke="#728ae9" stroke-width="3.3"/>
+                <circle cx="118" cy="40" r="29" fill="#455de7" stroke="white" stroke-width="3"/>
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" x="101" y="23">
+                  <circle cx="12" cy="8" r="5"/>
+                  <path d="M20 21a8 8 0 0 0-16 0"/>
+                </svg>
+                <circle cx="141" cy="54" r="12.5" fill="#6be5bf" stroke="white" stroke-width="2"/>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#223978" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" x="133" y="46">
+                  <path d="M20 6 9 17l-5-5"/>
+                </svg>
+                <g transform="translate(36 88)">
+                  <rect width="42" height="41" rx="9" fill="white"/>
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#223978" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" x="8" y="7">
+                    <path d="M10 12h4"/>
+                    <path d="M10 8h4"/>
+                    <path d="M14 21v-3a2 2 0 0 0-4 0v3"/>
+                    <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/>
+                    <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/>
+                  </svg>
+                </g>
+                <g transform="translate(97 88)">
+                  <rect width="42" height="41" rx="9" fill="white"/>
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#455de7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" x="8" y="7">
+                    <path d="M18 21a8 8 0 0 0-16 0"/>
+                    <circle cx="10" cy="8" r="5"/>
+                    <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/>
+                  </svg>
+                </g>
+                <g transform="translate(158 88)">
+                  <rect width="42" height="41" rx="9" fill="white"/>
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#223978" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" x="8" y="7">
+                    <path d="M10 12h4"/>
+                    <path d="M10 8h4"/>
+                    <path d="M14 21v-3a2 2 0 0 0-4 0v3"/>
+                    <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/>
+                    <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/>
+                  </svg>
+                </g>
+              </g>
+            </svg>
+          </span>
+          <span class="seleccionar" aria-hidden="true"><svg class="ico ico-agregar" width="18" height="18" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ico ico-elegido" width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <span class="texto-modulo">
+            <span class="nombre-modulo" id="modulo-3">Beneficiario Controlador</span>
+            <span class="detalle" id="descripcion-3">Revisa actas y cadenas de propiedad para identificar quién controla la empresa o recibe el beneficio final.</span>
+          </span>
+        </button>
+      </div>
+      <div class="acciones-modulos">
+        <a class="accion" href="#demo" aria-live="polite">Solicitar una demo personalizada</a>
+        <a class="enlace-secundario" href="#como-funciona">Ver un caso práctico</a>
+        <button class="enlace-secundario" type="button" hidden>Limpiar selección</button>
+      </div>
+      <h3 class="titulo-operacion">Módulos para tu operación diaria</h3>
+      <ul class="conjunto-diario">
+        <li class="diario">
+          <span class="linea-diaria"><svg class="ico" width="26" height="26" aria-hidden="true"><use href="#i-folder-open"/></svg></span>
+          <h4 class="nombre-modulo">Expediente KYC</h4>
+          <p class="detalle">Identifica a tus clientes y actualiza sus expedientes.</p>
         </li>
-        <li class="x-nav__cta"><a class="x-btn x-btn--primary" href="#demo">Agenda una DEMO</a></li>
+        <li class="diario">
+          <span class="linea-diaria"><svg class="ico" width="26" height="26" aria-hidden="true"><use href="#i-scan-search"/></svg></span>
+          <h4 class="nombre-modulo">PEP y listas de riesgo</h4>
+          <p class="detalle">Detecta coincidencias en listas y dales seguimiento.</p>
+        </li>
+        <li class="diario">
+          <span class="linea-diaria"><svg class="ico" width="26" height="26" aria-hidden="true"><use href="#i-user-round-check"/></svg></span>
+          <h4 class="nombre-modulo">Riesgo del cliente</h4>
+          <p class="detalle">Evalúa el riesgo y define el perfil transaccional de cada cliente.</p>
+        </li>
+        <li class="diario">
+          <span class="linea-diaria"><svg class="ico" width="26" height="26" aria-hidden="true"><use href="#i-chart-no-axes-combined"/></svg></span>
+          <h4 class="nombre-modulo">Monitoreo de operaciones</h4>
+          <p class="detalle">Controla umbrales, acumulaciones y pagos en efectivo.</p>
+        </li>
+        <li class="diario">
+          <span class="linea-diaria"><svg class="ico" width="26" height="26" aria-hidden="true"><use href="#i-file-check-corner"/></svg></span>
+          <h4 class="nombre-modulo">Avisos PLD</h4>
+          <p class="detalle">Prepara avisos e informes para el SAT y guarda los acuses.</p>
+        </li>
       </ul>
-    </nav>
-  </div>
-</header>
+    </div>
+  </section>
 
-<main id="contenido">
-
-  <!-- BLOQUE: hero-form -->
-  <section class="x-hero x-hero--duotone b-hero p-hero-ink" id="inicio" style="background-image: url('assets/bg-particles.svg'), url('assets/hero-pld.webp')">
-    <div class="x-container b-hero__grid">
-      <div class="b-hero__copy x-on-dark">
-        <p class="x-eyebrow">PARA EMPRESAS CON ACTIVIDADES VULNERABLES</p>
-        <h1 class="x-display p-hero-title">Conoce a tu cliente<br><strong>antes de cada operación.</strong></h1>
-        <p class="b-hero__desc">Descubre quién está detrás de cada cliente, consulta PEP y listas y evalúa su riesgo desde la cotización. Decide con una recomendación fundamentada y conserva la evidencia de cada revisión.</p>
-        <ul class="x-checklist">
-          <li>Dueño final identificado</li>
-          <li>Riesgo explicado</li>
-          <li>Decisiones documentadas</li>
-        </ul>
-        <div class="b-hero__cta">
-          <a class="x-btn x-btn--ghost-light" href="#evaluacion">Explora una evaluación <svg><use href="#i-arrow-down"/></svg></a>
+  <!-- ==================== Umbrales por actividad ====================
+       Los montos van en UMA dentro de cada <option>; los pesos se calculan con data-uma.
+       Al cambiar la UMA (cada febrero): actualizar data-uma, el texto "Referencia de…" de esta
+       sección y el umbral del paso 3 del caso práctico ($753,130.20 = 6,420 UMA). -->
+  <section class="umbrales" id="actividades" aria-labelledby="titulo-giros" data-uma="117.31">
+    <div class="ancho-pld consulta-giro">
+      <div class="giro-texto">
+        <div class="etiqueta">Actividades vulnerables en México</div>
+        <h2 class="titulo-pld" id="titulo-giros">¿Cuándo debes identificar a tu cliente y <span>presentar un aviso?</span></h2>
+        <p>Consulta los umbrales de tu actividad. En algunos casos, la obligación depende del tipo de operación y no solo del monto.</p>
+        <label for="consulta">Actividad que quieres consultar</label>
+        <div class="selector">
+          <!-- data-demo: actividad que se preselecciona en el formulario · data-estricto: "Por encima de" en vez de "A partir de" -->
+          <select id="consulta">
+            <option data-fraccion="VIII" data-icono="car-front" data-identificar="3210" data-avisar="6420"
+              data-demo="Comercialización de vehículos"
+              data-detalle="Aplica a la venta habitual o profesional de vehículos nuevos o usados. Revisa otras compras del mismo cliente y, por separado, la forma de pago.">Venta de vehículos</option>
+            <option data-fraccion="XV" data-icono="key-round" data-identificar="1605" data-estricto data-avisar="3210"
+              data-demo="Arrendamiento de inmuebles"
+              data-detalle="Usa la renta de un mes, aunque el pago sea trimestral. En copropiedad, cada propietario considera la renta mensual total y reporta la parte que recibió.">Arrendamiento de inmuebles</option>
+            <option data-fraccion="V" data-icono="landmark" data-identificar="Siempre" data-avisar="8025"
+              data-demo="Desarrollo, construcción e intermediación inmobiliaria"
+              data-detalle="Revisa las actividades habituales o profesionales de construcción, desarrollo o intermediación que involucren la compra o venta del inmueble.">Construcción e intermediación inmobiliaria</option>
+            <option data-fraccion="V Bis" data-icono="landmark" data-identificar="Siempre" data-avisar="8025"
+              data-demo="Recursos para desarrollos inmobiliarios"
+              data-detalle="Si recibes recursos para desarrollar inmuebles destinados a venta o renta, identifica cada aportación, la persona que la hizo y el proyecto al que se destinó.">Recursos para desarrollos inmobiliarios</option>
+            <option data-fraccion="IV" data-icono="coins" data-identificar="Siempre" data-avisar="1605"
+              data-demo="Préstamos, créditos y garantías"
+              data-detalle="Aplica al ofrecimiento habitual o profesional fuera de las entidades financieras. Para un préstamo, registra cuándo se pusieron los recursos a disposición del cliente.">Préstamos, créditos y garantías</option>
+            <option data-fraccion="XIII" data-icono="gift" data-identificar="1605" data-avisar="3210"
+              data-demo="Recepción de donativos"
+              data-detalle="Para asociaciones y sociedades sin fines de lucro. Identifica al donante y revisa si otras aportaciones suyas deben acumularse.">Recepción de donativos</option>
+            <option data-fraccion="XI" data-icono="receipt-text" data-identificar="Por acto previsto" data-avisar="Según representación"
+              data-demo="Servicios profesionales independientes"
+              data-detalle="Revisa si preparas alguno de los actos previstos en la fracción XI. El aviso aplica al ejecutar una operación financiera relacionada en nombre y representación del cliente.">Servicios profesionales independientes</option>
+            <option data-fraccion="XII" data-icono="landmark" data-identificar="Según el acto" data-avisar="Según el acto"
+              data-demo="Servicios de fe pública"
+              data-detalle="El tipo de fedatario y el acto determinan los requisitos. Por ejemplo, un poder irrevocable para actos de administración o dominio ante notario es objeto de aviso sin umbral monetario.">Servicios de fe pública</option>
+            <option data-fraccion="VI" data-icono="store" data-identificar="805" data-avisar="1605"
+              data-demo="Comercialización de joyas, relojes y metales preciosos"
+              data-detalle="Considera las compras y ventas que realices habitualmente o de forma profesional, incluida la intermediación. Revisa también las restricciones de efectivo.">Joyería, relojes, piedras y metales preciosos</option>
+            <option data-fraccion="VII" data-icono="store" data-identificar="2410" data-avisar="4815"
+              data-demo="Comercialización y subasta de obras de arte"
+              data-detalle="Revisa el valor de las operaciones de compraventa en la comercialización o subasta habitual o profesional de obras de arte.">Comercialización y subasta de arte</option>
+            <option data-fraccion="IX" data-icono="car-front" data-identificar="2410" data-avisar="4815"
+              data-demo="Servicios de blindaje"
+              data-detalle="El servicio de blindaje de vehículos terrestres o inmuebles tiene sus propios umbrales. Distingue el precio del servicio del valor de la compraventa.">Servicios de blindaje</option>
+            <option data-fraccion="X" data-icono="coins" data-identificar="Siempre" data-avisar="3210"
+              data-demo="Traslado o custodia de dinero y valores"
+              data-detalle="Si no se puede determinar el valor de lo trasladado o custodiado, el aviso se presenta en todos los casos previstos por esta fracción.">Traslado o custodia de dinero y valores</option>
+            <option data-fraccion="XIV" data-icono="store" data-identificar="Según mercancía" data-avisar="Según mercancía"
+              data-demo="Comercio exterior y servicios aduanales"
+              data-detalle="Revisa la mercancía, el valor en aduana y el supuesto de despacho. Para los bienes comprendidos en esta fracción, el canal ordinario se vincula con el pedimento.">Comercio exterior y servicios aduanales</option>
+            <option data-fraccion="XVI" data-icono="coins" data-identificar="Siempre" data-avisar="210" data-comision="4"
+              data-demo="Operaciones con activos virtuales"
+              data-detalle="Para los proveedores comprendidos, compara el monto de la operación y la comisión por separado. Si ambos alcanzan su umbral en una operación, se presenta un solo aviso por el monto.">Activos virtuales</option>
+            <option data-fraccion="II a)" data-icono="credit-card" data-identificar="805" data-avisar="1285"
+              data-demo="Tarjetas de crédito, de servicios o prepagadas"
+              data-detalle="Para emisores o comercializadores no financieros comprendidos en la Ley, considera el gasto mensual acumulado en la cuenta de la tarjeta.">Tarjetas de crédito o de servicios</option>
+            <option data-fraccion="II b) y c)" data-icono="credit-card" data-identificar="645" data-avisar="645"
+              data-demo="Tarjetas prepagadas y monederos"
+              data-detalle="Revisa por operación el tipo de instrumento y si se trata de emisión, comercialización o abono de recursos, según corresponda.">Tarjetas prepagadas y monederos</option>
+            <option data-fraccion="III" data-icono="receipt-text" data-identificar="Siempre" data-avisar="645"
+              data-demo="Cheques de viajero"
+              data-detalle="La emisión o comercialización habitual o profesional por sujetos distintos de las entidades financieras requiere identificar al cliente sin un monto mínimo.">Cheques de viajero</option>
+            <option data-fraccion="I" data-icono="gift" data-identificar="325" data-avisar="645"
+              data-demo="Juegos y sorteos"
+              data-detalle="Revisa la compra de boletos, fichas, el pago de premios y las operaciones vinculadas en los supuestos autorizados que abarca esta actividad.">Juegos con apuesta, concursos y sorteos</option>
+          </select>
+          <svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-chevron-down"/></svg>
         </div>
+        <a class="demo-giro" href="#demo">Quiero una demo para esta actividad</a>
       </div>
-
-      <div class="b-demo" id="demo">
-        <p class="x-eyebrow">TU CUMPLIMIENTO PLD EMPIEZA AQUÍ</p>
-        <h2 class="x-h4">Conoce cómo funciona.</h2>
-        <p class="b-demo__intro">Descubre cómo conocer a tus clientes antes de operar. Solicita una demo para tu empresa.</p>
-        <!-- Envío: la solicitud va al backend de Sofía, que registra en el CRM y manda el aviso por correo. Endpoint en js/blocks.js → "CONFIGURACIÓN" -->
-        <form class="b-demo__form" data-demo-form novalidate
-              data-busy="Registrando solicitud…"
-              data-error="No se pudo registrar. Intenta nuevamente."
-              data-error-network="No pudimos conectar. Intenta nuevamente.">
-          <div class="x-field"><label class="x-label" for="demo-name">Nombre</label><input class="x-input" id="demo-name" name="name" placeholder="Tu nombre y apellido" autocomplete="name" minlength="2" maxlength="100" required></div>
-          <div class="x-field"><label class="x-label" for="demo-email">Correo corporativo</label><input class="x-input" id="demo-email" name="email" type="email" placeholder="nombre@empresa.com" autocomplete="email" maxlength="150" required></div>
-          <div class="x-field"><label class="x-label" for="demo-company">Empresa</label><input class="x-input" id="demo-company" name="company" placeholder="Nombre de tu empresa" autocomplete="organization" minlength="2" maxlength="150" required></div>
-          <div class="x-field"><label class="x-label" for="demo-activity">¿Qué actividad vulnerable realizas?</label>
-            <select class="x-select" id="demo-activity" name="activity" required>
-              <option value="" disabled selected>Selecciona una opción</option>
-              <option>Venta de vehículos o blindaje</option>
-              <option>Casinos, apuestas y sorteos</option>
-              <option>Joyería, relojería, metales y piedras preciosas</option>
-              <option>Inmuebles: desarrollo, compraventa o arrendamiento</option>
-              <option>Préstamos, casas de empeño y medios de pago</option>
-              <option>Arte, galerías y subastas</option>
-              <option>Servicios profesionales y fe pública</option>
-              <option>Traslado o custodia de valores y servicios aduanales</option>
-              <option>Donativos y activos virtuales</option>
-              <option>Otra actividad vulnerable</option>
-            </select>
+      <div class="giro-ficha">
+        <div class="tipo-giro">
+          <div class="tipo-art"><svg class="ico" width="23" height="23" aria-hidden="true"><use href="#i-car-front"/></svg> <span>Art. 17 · Fracción <span data-giro="fraccion">VIII</span></span></div>
+          <div class="alternador" role="group" aria-label="Unidad de los umbrales">
+            <button type="button" aria-pressed="true" data-unidad="MXN">MXN</button>
+            <button type="button" aria-pressed="false" data-unidad="UMA">UMA</button>
           </div>
-          <div class="b-demo__honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
-          <label class="x-check"><input type="checkbox" name="consent" id="demo-consent" required> Quiero que Xternall me contacte sobre una demo.</label>
-          <button class="x-btn x-btn--primary x-btn--block" type="submit" data-label="Solicitar una demo">Solicitar una demo</button>
-          <p class="b-demo__error" role="alert" hidden></p>
-          <noscript><p class="b-demo__error">Para solicitar tu demostración, escribe a <a href="mailto:ventas@xternall.com">ventas@xternall.com</a>.</p></noscript>
-          <p class="b-demo__foot"><svg class="x-ico"><use href="#i-message"/></svg><span>Una conversación enfocada en tu actividad.</span></p>
-        </form>
-        <div class="b-demo__success" role="status" tabindex="-1" hidden>
-          <span class="x-icon"><svg><use href="#i-check-circle"/></svg></span>
-          <strong>Tu solicitud quedó registrada.</strong>
-          <p>Guardamos tus datos y tu interés en una demostración de Xternall PLD.</p>
-          <div class="b-demo__folio" data-folio hidden><small>Tu folio de solicitud</small><b></b><small>Conserva esta referencia para dar seguimiento.</small></div>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <h3 data-giro="nombre">Venta de vehículos</h3>
+          <div class="cifras">
+            <div data-cifra="identificar"><strong><svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-folder-search"/></svg>Identificación</strong><span>A partir de</span><b>$376,565.10</b></div>
+            <div data-cifra="avisar"><strong><svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-file-check-corner"/></svg>Aviso ordinario</strong><span>A partir de</span><b>$753,130.20</b><small hidden></small></div>
+          </div>
+          <p class="detalle-giro" data-giro="detalle">Aplica a la venta habitual o profesional de vehículos nuevos o usados. Revisa otras compras del mismo cliente y, por separado, la forma de pago.</p>
+        </div>
+        <div class="referencia-giro">
+          <p>Referencia de 2026 · UMA diaria de $117.31 desde el 1 de febrero. Revisa la fecha de tu operación y las reglas de acumulación.</p>
+          <a href="https://sppld.sat.gob.mx/pld/interiores/umbrales.html" target="_blank" rel="noopener noreferrer">Umbrales del SAT</a><a href="https://sppld.sat.gob.mx/pld/interiores/restriccion.html" target="_blank" rel="noopener noreferrer">Límites de efectivo</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- BLOQUE: strip -->
-  <div class="x-overlap b-strip">
-    <span>PARA CADA ACTIVIDAD VULNERABLE</span>
-    <div class="b-strip__items">
-      <span><svg class="x-ico"><use href="#i-car"/></svg>Agencias de autos</span>
-      <span><svg class="x-ico"><use href="#i-dice"/></svg>Casinos y sorteos</span>
-      <span><svg class="x-ico"><use href="#i-gem"/></svg>Joyerías y relojerías</span>
-      <span><svg class="x-ico"><use href="#i-building"/></svg>Inmobiliarias</span>
-      <span><svg class="x-ico"><use href="#i-receipt"/></svg>Casas de empeño</span>
-      <span><svg class="x-ico"><use href="#i-plus"/></svg>Y otras actividades vulnerables</span>
-    </div>
-  </div>
-
-  <!-- BLOQUE: steps (preguntas clave) -->
-  <section class="x-section" id="solucion">
-    <div class="x-container">
-      <div class="x-split-head">
-        <div>
-          <p class="x-eyebrow">ANTES DE OPERAR</p>
-          <h2 class="x-h2">Cada operación trae preguntas.<br><span class="x-h-accent">Respóndelas antes.</span></h2>
+  <!-- ==================== Caso práctico: cada paso muestra su ficha ==================== -->
+  <section class="ejemplo" id="como-funciona" aria-labelledby="ejemplo-titulo">
+    <div class="pasos">
+      <div class="etiqueta">Xternall PLD en acción</div>
+      <h2 id="ejemplo-titulo">De la cotización al aviso</h2>
+      <p>Dos compras en distintas sucursales de una agencia. ¿Cómo sabe tu equipo que corresponde presentar un aviso?</p>
+      <div class="etapas">
+        <div class="etapa">
+          <button type="button" aria-expanded="true" aria-disabled="true" aria-controls="paso-0"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-id-card"/></svg><span>Identifica a tu cliente</span><svg class="ico ico-abrir" width="19" height="19" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ico ico-cerrar" width="19" height="19" aria-hidden="true"><use href="#i-minus"/></svg></button>
+          <p id="paso-0">Una empresa solicita una cotización. Consulta su expediente, confirma quién la representa y revisa las personas físicas que la controlan o reciben el beneficio final.</p>
         </div>
-        <p>Si revisas cuando la venta ya se cerró, llegas tarde. Las respuestas de cumplimiento empiezan con la cotización.</p>
+        <div class="etapa">
+          <button type="button" aria-expanded="false" aria-disabled="false" aria-controls="paso-1"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-scan-search"/></svg><span>Revisa el riesgo antes de avanzar</span><svg class="ico ico-abrir" width="19" height="19" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ico ico-cerrar" width="19" height="19" aria-hidden="true"><use href="#i-minus"/></svg></button>
+          <p id="paso-1" hidden>Compara la compra con el perfil del cliente. Revisa personas políticamente expuestas (PEP), listas de riesgo y forma de pago. Una alerta permite al responsable evaluar el caso y dejar constancia de su decisión.</p>
+        </div>
+        <div class="etapa">
+          <button type="button" aria-expanded="false" aria-disabled="false" aria-controls="paso-2"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-bell-ring"/></svg><span>Detecta cuándo se alcanza el umbral</span><svg class="ico ico-abrir" width="19" height="19" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ico ico-cerrar" width="19" height="19" aria-hidden="true"><use href="#i-minus"/></svg></button>
+          <p id="paso-2" hidden>El cliente ya compró un vehículo por $400,000 en otra sucursal de la misma agencia. La segunda venta, también de $400,000, lleva el acumulado por encima del umbral de aviso.</p>
+        </div>
+        <div class="etapa">
+          <button type="button" aria-expanded="false" aria-disabled="false" aria-controls="paso-3"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-file-check-corner"/></svg><span>Prepara el aviso y guarda el acuse</span><svg class="ico ico-abrir" width="19" height="19" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ico ico-cerrar" width="19" height="19" aria-hidden="true"><use href="#i-minus"/></svg></button>
+          <p id="paso-3" hidden>Genera el XML con los datos de la operación, revisa la información y presenta el aviso en el portal oficial. Vincula el acuse al expediente para reconstruir todo el proceso en una revisión.</p>
+        </div>
       </div>
-      <div class="b-steps p-steps">
-        <article class="x-card x-card--hover b-step">
-          <div class="b-step__top"><span class="x-icon"><svg><use href="#i-users"/></svg></span><span class="b-step__num">01</span></div>
-          <h3 class="x-title-card">“¿Quién está contratando conmigo y por cuenta de quién actúa?”</h3>
-          <p>Sigue las sociedades hasta la persona física e identifica al dueño final (beneficiario controlador).</p>
-        </article>
-        <article class="x-card x-card--hover b-step">
-          <div class="b-step__top"><span class="x-icon"><svg><use href="#i-file-check"/></svg></span><span class="b-step__num">02</span></div>
-          <h3 class="x-title-card">“¿Puedo continuar o falta resolver algo?”</h3>
-          <p>Consulta la recomendación con su fundamento y lo que queda pendiente.</p>
-        </article>
-        <article class="x-card x-card--hover b-step">
-          <div class="b-step__top"><span class="x-icon"><svg><use href="#i-bell"/></svg></span><span class="b-step__num">03</span></div>
-          <h3 class="x-title-card">“¿Debo presentar un aviso y qué debo conservar?”</h3>
-          <p>Identifica si aplica un aviso, su plazo y la evidencia que lo respalda.</p>
-        </article>
+      <a class="accion" href="#demo">Solicitar una demo</a>
+    </div>
+    <div class="muestra" aria-live="polite">
+      <div data-muestra>
+        <div class="ficha">
+          <div class="referencia"><svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-clipboard-list"/></svg>Venta de vehículo · Ejemplo ilustrativo</div>
+          <h3>Expediente del cliente</h3>
+          <dl>
+            <div><dt>Tipo de cliente</dt><dd>Persona moral</dd></div>
+            <div><dt>Representante legal</dt><dd>Identificado</dd></div>
+            <div><dt>Beneficiario Controlador</dt><dd>Documentado</dd></div>
+          </dl>
+          <div class="archivo"><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Acta, poderes y estructura de propiedad</span></div>
+        </div>
+      </div>
+      <div data-muestra hidden>
+        <div class="ficha">
+          <div class="referencia"><svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-clipboard-list"/></svg>Venta de vehículo · Ejemplo ilustrativo</div>
+          <h3>Revisión de la compra</h3>
+          <dl>
+            <div><dt>PEP y listas de riesgo</dt><dd>Sin coincidencias</dd></div>
+            <div><dt>Riesgo individual</dt><dd>Medio</dd></div>
+            <div><dt>Forma de pago</dt><dd>Transferencia</dd></div>
+          </dl>
+          <div class="archivo"><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Evaluación de riesgo y revisión del perfil</span></div>
+        </div>
+      </div>
+      <div data-muestra hidden>
+        <div class="ficha">
+          <div class="referencia"><svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-clipboard-list"/></svg>Venta de vehículo · Ejemplo ilustrativo</div>
+          <h3>Alerta por acumulación</h3>
+          <dl>
+            <div><dt>Primera venta · noviembre</dt><dd>$400,000.00</dd></div>
+            <div><dt>Segunda venta · diciembre</dt><dd>$400,000.00</dd></div>
+            <div><dt>Total acumulado</dt><dd>$800,000.00</dd></div>
+          </dl>
+          <div class="barra">
+            <div aria-hidden="true"></div>
+            <p>Umbral de aviso · $753,130.20</p>
+          </div>
+          <div class="archivo"><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Umbral de aviso de 2026 superado</span></div>
+        </div>
+        <p class="nota-ejemplo">Ventas liquidadas en 2026. Importes en pesos antes de contribuciones y accesorios.</p>
+      </div>
+      <div data-muestra hidden>
+        <div class="ficha">
+          <div class="referencia"><svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-clipboard-list"/></svg>Venta de vehículo · Ejemplo ilustrativo</div>
+          <h3>Evidencia de la operación</h3>
+          <dl>
+            <div><dt>Archivo XML</dt><dd>Revisado</dd></div>
+            <div><dt>Aviso al SAT</dt><dd>Presentado</dd></div>
+            <div><dt>Acuse de recepción</dt><dd>Archivado</dd></div>
+          </dl>
+          <div class="archivo"><span class="check"><svg class="ico" width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span><span>Expediente, análisis y acuse vinculados</span></div>
+        </div>
       </div>
     </div>
+    <a class="accion volver" href="#demo">Solicitar una demo personalizada</a>
   </section>
 
-  <!-- BLOQUE: product-demo (evaluación de una cotización) -->
-  <section class="x-section x-section--soft x-section--curved" id="evaluacion">
-    <div class="x-container">
-      <div class="x-section-head">
-        <p class="x-eyebrow">EXPLORA UNA EVALUACIÓN</p>
-        <h2 class="x-h2">Una cotización.<br><span class="x-h-accent">Todo lo que hay detrás.</span></h2>
-        <p class="x-lead">Recorre el caso de una agencia de autos: de la cotización a la persona que controla al cliente.</p>
+  <!-- ==================== Controles y evidencias ==================== -->
+  <section class="cobertura bloque-pld" id="cobertura" aria-labelledby="titulo-cobertura">
+    <div class="ancho-pld">
+      <div class="intro-pld">
+        <h2 class="titulo-pld" id="titulo-cobertura">¿Cómo demuestras <span>que estás cumpliendo?</span></h2>
+        <p>Consulta qué debe revisar tu equipo y qué evidencia conviene conservar en cada etapa.</p>
       </div>
-
-      <div class="b-window">
-        <div class="b-window__head">
-          <div class="b-window__title">
-            <span class="b-window__mark"><img src="assets/favicon.svg" alt=""></span>
-            <span><strong>A, S.A. de C.V.</strong><small>Cotización de ejemplo · Agencia de autos</small></span>
+      <div class="areas" role="group" aria-label="Aspectos del cumplimiento">
+        <button type="button" aria-pressed="true" aria-controls="area-empresa"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-building-2"/></svg>Empresa y sucursales</button>
+        <button type="button" aria-pressed="false" aria-controls="area-personal"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-users-round"/></svg>Personal</button>
+        <button type="button" aria-pressed="false" aria-controls="area-avisos"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-scan-search"/></svg>Avisos y alertas</button>
+        <button type="button" aria-pressed="false" aria-controls="area-auditoria"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-clipboard-check"/></svg>Auditoría</button>
+        <button type="button" aria-pressed="false" aria-controls="area-autoridad"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-landmark"/></svg>Autoridad</button>
+      </div>
+      <div aria-live="polite">
+        <div class="area-activa" id="area-empresa">
+          <div class="area-texto">
+            <h3>Mantén claras las responsabilidades por empresa</h3>
+            <p>Organiza a tus responsables de cumplimiento, las políticas del grupo y los expedientes que corresponden a cada razón social.</p>
+            <dl>
+              <div>
+                <dt>Responsable de cumplimiento</dt>
+                <dd>Da seguimiento a la designación, aceptación y vigencia del representante. El trámite se realiza en el portal oficial.</dd>
+              </div>
+              <div>
+                <dt>Grupo empresarial</dt>
+                <dd>Comparte las políticas aplicables y conserva por separado las obligaciones y evidencias de cada RFC.</dd>
+              </div>
+              <div>
+                <dt>Riesgo del negocio</dt>
+                <dd>Utiliza tus operaciones, tipos de clientes, zonas y canales para decidir qué controles reforzar.</dd>
+              </div>
+            </dl>
           </div>
-          <span class="x-badge">Vista ilustrativa</span>
-        </div>
-        <div class="b-window__body" data-tabs>
-          <div class="b-window__toolbar">
-            <div class="x-tabs" role="tablist" aria-label="Evaluación de la cotización">
-              <button class="x-tab" role="tab" id="tab-red" aria-controls="panel-red" aria-selected="true">Red de propiedad</button>
-              <button class="x-tab" role="tab" id="tab-listas" aria-controls="panel-listas" aria-selected="false" tabindex="-1">PEP y listas</button>
-              <button class="x-tab" role="tab" id="tab-resultado" aria-controls="panel-resultado" aria-selected="false" tabindex="-1">Resultado</button>
+          <div class="expediente">
+            <div class="exp-cabeza">
+              <div class="exp-sello"><svg class="ico" width="29" height="29" aria-hidden="true"><use href="#i-building-2"/></svg></div>
+              <div><small>Ejemplo de evidencia</small><h4>Gobierno de PLD</h4></div>
             </div>
-          </div>
-
-          <!-- Solo esta página: red de propiedad (árbol) -->
-          <div role="tabpanel" id="panel-red" aria-labelledby="tab-red">
-            <div class="p-tree-head"><strong>¿Quién está detrás de A, S.A. de C.V.?</strong><small>Ejemplo con 3 niveles · sin tope de niveles</small></div>
-            <ul class="p-tree" aria-label="Red de propiedad de A, S.A. de C.V.">
-              <li><div class="p-tree__node"><span class="p-tree__ico"><svg><use href="#i-building"/></svg></span><strong>A, S.A. de C.V.</strong><span class="p-tree__rel">Cliente</span></div>
-                <ul>
-                  <li><div class="p-tree__node"><span class="p-tree__ico"><svg><use href="#i-building"/></svg></span><strong>B, S.A. de C.V.</strong><span class="p-tree__rel">80% de A</span></div>
-                    <ul>
-                      <li><div class="p-tree__node"><span class="p-tree__ico"><svg><use href="#i-building"/></svg></span><strong>C, S.A. de C.V.</strong><span class="p-tree__rel">70% de B</span></div>
-                        <ul>
-                          <li><div class="p-tree__node p-tree__node--person p-tree__node--bc"><span class="p-tree__ico"><svg><use href="#i-user-check"/></svg></span><strong>Ana Ruiz Lozano</strong><span class="p-tree__rel">60% de C</span><span class="p-tree__total">total 33.60%</span><span class="x-badge x-badge--success">Dueña final identificada</span></div></li>
-                          <li><div class="p-tree__node p-tree__node--person"><span class="p-tree__ico"><svg><use href="#i-user-check"/></svg></span><strong>Laura Treviño Garza</strong><span class="p-tree__rel">40% de C</span><span class="p-tree__total">total 22.40%</span></div></li>
-                        </ul>
-                      </li>
-                      <li><div class="p-tree__node p-tree__node--person"><span class="p-tree__ico"><svg><use href="#i-user-check"/></svg></span><strong>Jorge Salinas Ortega</strong><span class="p-tree__rel">30% de B</span><span class="p-tree__total">total 24.00%</span><span class="x-badge x-badge--warning">Cerca de 25%</span></div></li>
-                    </ul>
-                  </li>
-                  <li><div class="p-tree__node p-tree__node--person"><span class="p-tree__ico"><svg><use href="#i-user-check"/></svg></span><strong>Marta Lozano Díaz</strong><span class="p-tree__rel">20% de A</span><span class="p-tree__total">total 20.00%</span></div></li>
-                </ul>
-              </li>
+            <ul>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-file-check-corner"/></svg>Designación y aceptación<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-scroll-text"/></svg>Manual de Políticas Internas<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-layout-list"/></svg>Evaluación de riesgos<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
             </ul>
-            <div class="p-calc">
-              <div><small>Participación indirecta de Ana en A</small><strong>80% × 70% × 60% = 33.60%</strong></div>
-              <p>Multiplicar por ruta; sumar las rutas de la misma persona.</p>
-            </div>
-            <p class="b-note">Orden para decidir: 25% o más de propiedad · control por otros medios · persona de más alto cargo.</p>
+            <div class="exp-base"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-folder-open"/></svg> Documentos de respaldo <svg class="ico" width="17" height="17" aria-hidden="true"><use href="#i-lock-keyhole"/></svg></div>
           </div>
-
-          <div role="tabpanel" id="panel-listas" aria-labelledby="tab-listas" hidden>
-            <p class="p-panel-lead">Se revisa a toda la red. Una posible coincidencia en un socio se analiza y se descarta con su motivo.</p>
-            <div class="b-table-wrap">
-              <table class="b-table p-table">
-                <thead><tr><th>Nombre</th><th>Papel</th><th>PEP</th><th>Listas</th></tr></thead>
-                <tbody>
-                  <tr><td>A, S.A. de C.V.</td><td>Cliente</td><td><span class="x-badge x-badge--success">No PEP</span></td><td><span class="x-badge x-badge--success">Sin coincidencia</span></td></tr>
-                  <tr><td>Ana Ruiz Lozano</td><td>Dueña final · 33.6%</td><td><span class="x-badge x-badge--success">No PEP</span></td><td><span class="x-badge x-badge--success">Sin coincidencia</span></td></tr>
-                  <tr><td>Jorge Salinas Ortega</td><td>Socio de B · 24%</td><td><span class="x-badge x-badge--success">No PEP</span></td><td><span class="x-badge x-badge--plain p-badge-gray">Descartada</span></td></tr>
-                  <tr><td>Laura Treviño Garza</td><td>Socia de C · 22.4%</td><td><span class="x-badge x-badge--success">No PEP</span></td><td><span class="x-badge x-badge--success">Sin coincidencia</span></td></tr>
-                  <tr><td>Marta Lozano Díaz</td><td>Socia de A · 20%</td><td><span class="x-badge x-badge--success">No PEP</span></td><td><span class="x-badge x-badge--success">Sin coincidencia</span></td></tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="b-snap p-snap-full p-match">
-              <div class="b-snap__head"><span><b>Posible coincidencia:</b> Jorge Salinas Ortega</span><span class="b-snap__pill b-snap__pill--gray">Descartada</span></div>
-              <table class="b-snap__stack">
-                <thead><tr><th>Dato</th><th>En el expediente</th><th>En la lista</th><th>¿Coincide?</th></tr></thead>
-                <tbody>
-                  <tr><td>Nombre</td><td>Jorge Salinas Ortega</td><td>Jorge Salinas Ortiz</td><td><span class="b-snap__pill b-snap__pill--pending">Parecido</span></td></tr>
-                  <tr><td>Fecha de nacimiento</td><td>14/05/1978</td><td>02/11/1965</td><td><span class="b-snap__pill b-snap__pill--bad">No coincide</span></td></tr>
-                  <tr><td>Nacionalidad</td><td>Mexicana</td><td>Mexicana</td><td><span class="b-snap__pill b-snap__pill--ok">Coincide</span></td></tr>
-                </tbody>
-              </table>
-              <p class="b-snap__foot">Motivo: la fecha de nacimiento no coincide. Queda registrado con fecha y responsable.</p>
-            </div>
-          </div>
-
-          <div role="tabpanel" id="panel-resultado" aria-labelledby="tab-resultado" hidden>
-            <p class="p-panel-lead">Cinco respuestas en lugar de un solo "cumple": Aplicabilidad · Expediente · Riesgo · Operación · Avisos. Cada una con su motivo, su evidencia, su responsable y la regla aplicada.</p>
-            <div class="p-result">
-              <div class="p-verdict">
-                <small>¿Puede continuar la operación?</small>
-                <div class="p-verdict__tags"><span class="x-badge x-badge--warning">Con pendientes</span><span class="x-badge">Aviso a la UIF si se concreta</span></div>
-                <div class="p-decision">
-                  <span class="p-choice">Puede continuar</span>
-                  <span class="p-choice is-on">Con pendientes</span>
-                  <span class="p-choice">Detener</span>
-                </div>
-                <p class="p-verdict__note"><svg class="x-ico"><use href="#i-shield"/></svg>La decisión es de tu organización.</p>
+        </div>
+        <div class="area-activa" id="area-personal" hidden>
+          <div class="area-texto">
+            <h3>Documenta cómo se prepara tu equipo</h3>
+            <p>Relaciona cada puesto con los conocimientos que necesita y conserva la evidencia de la capacitación de cada persona.</p>
+            <dl>
+              <div>
+                <dt>Capacitación anual</dt>
+                <dd>Organiza el programa por función y conserva materiales, asistencia, evaluaciones y constancias.</dd>
               </div>
-              <div class="b-snap">
-                <div class="b-snap__head"><span><b>Por qué</b></span><a class="p-snap-link" href="#demo">¿Cómo calculamos esto?</a></div>
-                <table><tbody>
-                  <tr><td>Aplicabilidad</td><td><span class="b-snap__pill b-snap__pill--ok">Aplica</span></td></tr>
-                  <tr><td>Expediente</td><td><span class="b-snap__pill b-snap__pill--pending">3 pendientes</span></td></tr>
-                  <tr><td>Riesgo</td><td><span class="b-snap__pill b-snap__pill--bad">Alto</span></td></tr>
-                  <tr><td>Operación</td><td><span class="b-snap__pill b-snap__pill--ok">Dentro del perfil</span></td></tr>
-                  <tr><td>Avisos</td><td><span class="b-snap__pill b-snap__pill--pending">Aviso si se concreta</span></td></tr>
-                </tbody></table>
+              <div>
+                <dt>Ingreso a puestos sensibles</dt>
+                <dd>Programa la capacitación de quienes atienden al público o administran recursos antes de iniciar o al asumir su función.</dd>
               </div>
+              <div>
+                <dt>Selección de personal<small>Próximamente</small></dt>
+                <dd>Podrás revisar capacidad técnica, experiencia y honorabilidad, guardar la declaración firmada y documentar las medidas de seguimiento.</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="expediente">
+            <div class="exp-cabeza">
+              <div class="exp-sello"><svg class="ico" width="29" height="29" aria-hidden="true"><use href="#i-users-round"/></svg></div>
+              <div><small>Ejemplo de evidencia</small><h4>Expediente de capacitación</h4></div>
             </div>
+            <ul>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-file-check-corner"/></svg>Programa y materiales<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-scroll-text"/></svg>Lista de asistencia<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-layout-list"/></svg>Evaluación y constancia<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+            </ul>
+            <div class="exp-base"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-folder-open"/></svg> Documentos de respaldo <svg class="ico" width="17" height="17" aria-hidden="true"><use href="#i-lock-keyhole"/></svg></div>
           </div>
         </div>
-        <div class="b-window__foot"><svg class="x-ico"><use href="#i-info"/></svg>Vista ilustrativa · Datos de ejemplo</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BLOQUE: steps--4 (cómo funciona) -->
-  <section class="x-section" id="como-funciona">
-    <div class="x-container">
-      <div class="x-split-head">
-        <div>
-          <p class="x-eyebrow">DE LA COTIZACIÓN A LA DECISIÓN</p>
-          <h2 class="x-h2">Cada paso, revisado.<br><span class="x-h-accent">Cada decisión, explicada.</span></h2>
+        <div class="area-activa" id="area-avisos" hidden>
+          <div class="area-texto">
+            <h3>Actúa a tiempo ante una operación inusual</h3>
+            <p>Revisa qué cambió en el comportamiento del cliente, qué información respalda la alerta y a quién le corresponde resolverla.</p>
+            <dl>
+              <div>
+                <dt>Monitoreo de operaciones</dt>
+                <dd>Compara los movimientos con el perfil esperado, las operaciones acumuladas y las restricciones de pago.</dd>
+              </div>
+              <div>
+                <dt>Aviso de 24 horas</dt>
+                <dd>Documenta cuándo surgió la sospecha o se conocieron los indicios. Puede aplicar incluso si la operación se canceló.</dd>
+              </div>
+              <div>
+                <dt>Seguimiento mensual</dt>
+                <dd>Organiza los avisos, informes en ceros o informes especiales que correspondan y vincula sus acuses.</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="expediente">
+            <div class="exp-cabeza">
+              <div class="exp-sello"><svg class="ico" width="29" height="29" aria-hidden="true"><use href="#i-scan-search"/></svg></div>
+              <div><small>Ejemplo de evidencia</small><h4>Seguimiento del caso</h4></div>
+            </div>
+            <ul>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-file-check-corner"/></svg>Operaciones del cliente<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-scroll-text"/></svg>Análisis y decisión<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-layout-list"/></svg>Aviso y acuse de recepción<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+            </ul>
+            <div class="exp-base"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-folder-open"/></svg> Documentos de respaldo <svg class="ico" width="17" height="17" aria-hidden="true"><use href="#i-lock-keyhole"/></svg></div>
+          </div>
         </div>
-        <p>Conoce a tu cliente la primera vez y aprovecha su expediente en las siguientes operaciones.</p>
-      </div>
-      <div class="b-steps b-steps--4">
-        <article class="b-step b-step--flat"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-file"/></svg></span><span class="b-step__num">01</span><svg class="b-step__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></div><h3 class="x-title-card">Recibe la cotización</h3><p>Súbela en PDF, imagen o Excel, o captúrala. Xternall lee los datos, tú los confirmas y con el RFC encuentra o da de alta al cliente.</p></article>
-        <article class="b-step b-step--flat"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-users"/></svg></span><span class="b-step__num">02</span><svg class="b-step__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></div><h3 class="x-title-card">Entiende quién está detrás</h3><p>Recorre la cadena de sociedades sin tope de niveles. La IA propone los socios a partir del acta y una persona los confirma.</p></article>
-        <article class="b-step b-step--flat"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-search"/></svg></span><span class="b-step__num">03</span><svg class="b-step__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></div><h3 class="x-title-card">Consulta y evalúa</h3><p>Revisa a toda la red en PEP y listas, y obtén un nivel de riesgo Bajo, Medio o Alto con los factores que lo explican.</p></article>
-        <article class="b-step b-step--flat"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-shield"/></svg></span><span class="b-step__num">04</span></div><h3 class="x-title-card">Decide y documenta</h3><p>Lee la recomendación con su fundamento. Tu organización decide y queda registrado quién, cuándo y por qué.</p></article>
-      </div>
-      <p class="p-center-cta"><a class="x-btn x-btn--outline" href="#demo">Veamos cómo aplicarlo en tu empresa <svg><use href="#i-arrow-up-right"/></svg></a></p>
-    </div>
-  </section>
-
-  <!-- BLOQUE: steps (seguimiento) -->
-  <section class="x-section x-section--grid x-section--curved">
-    <div class="x-container">
-      <div class="x-split-head">
-        <div>
-          <p class="x-eyebrow">ATENCIÓN ANTES DEL UMBRAL</p>
-          <h2 class="x-h2">Vigila cada cliente.<br><span class="x-h-accent">Anticipa cada aviso.</span></h2>
+        <div class="area-activa" id="area-auditoria" hidden>
+          <div class="area-texto">
+            <h3>Dale a tu auditor la evidencia de cada decisión</h3>
+            <p>Tu equipo conserva la documentación en Xternall. Un despacho aliado puede realizar la revisión mensual y un auditor calificado, el dictamen anual.</p>
+            <dl>
+              <div>
+                <dt>Revisión mensual opcional</dt>
+                <dd>El despacho puede detectar expedientes incompletos, avisos pendientes y alertas sin resolver.</dd>
+              </div>
+              <div>
+                <dt>Auditoría anual</dt>
+                <dd>Si tu empresa es de riesgo alto, requiere un auditor externo independiente. Antes de contratarlo verifica sus credenciales y posibles conflictos de interés.</dd>
+              </div>
+              <div>
+                <dt>Correcciones</dt>
+                <dd>Vincula los hallazgos con los documentos revisados y define quién debe resolverlos y en qué plazo.</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="expediente">
+            <div class="exp-cabeza">
+              <div class="exp-sello"><svg class="ico" width="29" height="29" aria-hidden="true"><use href="#i-clipboard-check"/></svg></div>
+              <div><small>Ejemplo de evidencia</small><h4>Expediente de auditoría</h4></div>
+            </div>
+            <ul>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-file-check-corner"/></svg>Muestra de expedientes<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-scroll-text"/></svg>Dictamen y hallazgos<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-layout-list"/></svg>Evidencia de correcciones<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+            </ul>
+            <div class="exp-base"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-folder-open"/></svg> Documentos de respaldo <svg class="ico" width="17" height="17" aria-hidden="true"><use href="#i-lock-keyhole"/></svg></div>
+          </div>
         </div>
-        <p>Las operaciones se acumulan. Xternall suma lo facturado y te avisa a tiempo.</p>
-      </div>
-      <div class="b-steps">
-        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-chart"/></svg></span></div><h3 class="x-title-card">Acumulado por actividad</h3><p>Suma lo facturado por cliente y actividad, y avisa antes de llegar al umbral.</p></article>
-        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-bell"/></svg></span></div><h3 class="x-title-card">Alertas a quien corresponde</h3><p>Define a qué porcentaje del umbral se avisa y a quién.</p></article>
-        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-clock"/></svg></span></div><h3 class="x-title-card">Avisos con plazo</h3><p>Identifica si aplica un aviso, su fecha límite y registra el acuse.</p></article>
-        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-receipt"/></svg></span></div><h3 class="x-title-card">Factura como evidencia</h3><p>Al cerrar la venta, sube la factura. Si el RFC no coincide con el cliente, te avisa.</p></article>
-        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-layout"/></svg></span></div><h3 class="x-title-card">Centro de control</h3><p>Pendientes por prioridad y los clientes más cerca del umbral.</p></article>
-        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-eye"/></svg></span></div><h3 class="x-title-card">Ventas ve lo necesario</h3><p>Quien vende ve un estado neutro, nunca el motivo de una alerta.</p></article>
+        <div class="area-activa" id="area-autoridad" hidden>
+          <div class="area-texto">
+            <h3>Reconstruye una operación cuando te la soliciten</h3>
+            <p>Localiza desde la identificación del cliente hasta la evidencia de la decisión que tomó tu equipo.</p>
+            <dl>
+              <div>
+                <dt>Resguardo documental</dt>
+                <dd>La regla general es conservar el soporte al menos 10 años desde cada operación. Hay supuestos con un tratamiento especial.</dd>
+              </div>
+              <div>
+                <dt>Evidencia para verificaciones</dt>
+                <dd>Reúne los documentos, las operaciones y los acuses del periodo solicitado y limita el acceso al personal autorizado.</dd>
+              </div>
+              <div>
+                <dt>Requerimientos del SAT o la UIF<small>Próximamente</small></dt>
+                <dd>Podrás registrar el oficio, asignar responsables, vigilar vencimientos y guardar la respuesta con su acuse.</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="expediente">
+            <div class="exp-cabeza">
+              <div class="exp-sello"><svg class="ico" width="29" height="29" aria-hidden="true"><use href="#i-landmark"/></svg></div>
+              <div><small>Ejemplo de evidencia</small><h4>Soporte de la operación</h4></div>
+            </div>
+            <ul>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-file-check-corner"/></svg>Expediente del cliente<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-scroll-text"/></svg>Contrato, factura y pagos<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+              <li><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-layout-list"/></svg>Análisis y acuses<svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-circle-check"/></svg></li>
+            </ul>
+            <div class="exp-base"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-folder-open"/></svg> Documentos de respaldo <svg class="ico" width="17" height="17" aria-hidden="true"><use href="#i-lock-keyhole"/></svg></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- BLOQUE: evidence-split + app-snap (autoevaluación) -->
-  <section class="x-section" id="autoevaluacion">
-    <div class="x-container b-evidence-split">
+  <!-- ==================== Fechas clave ==================== -->
+  <section class="calendario bloque-pld" id="fechas" aria-labelledby="titulo-calendario">
+    <div class="ancho-pld">
+      <div class="intro-pld">
+        <div class="etiqueta">Calendario de la reforma</div>
+        <h2 class="titulo-pld" id="titulo-calendario">Fechas clave de la <span>Ley Antilavado</span></h2>
+      </div>
+      <ol class="fechas">
+        <li>
+          <span>30 nov 2026</span>
+          <h3>Nuevas reglas</h3>
+          <p>Entrada en vigor general de las Reglas, con plazos específicos para algunas obligaciones.</p>
+        </li>
+        <li>
+          <span>1 mar 2027</span>
+          <h3>Riesgo y personal</h3>
+          <p>Ten listo el EBR para la autoridad. Aplica los nuevos controles de clientes, Beneficiario Controlador y selección de personal de nuevo ingreso.</p>
+        </li>
+        <li>
+          <span>1 jun 2027</span>
+          <h3>Monitoreo automatizado</h3>
+          <p>Fecha límite para contar con los mecanismos automatizados e incluir las operaciones realizadas desde ese día.</p>
+        </li>
+        <li>
+          <span>Durante 2027</span>
+          <h3>Capacitación anual</h3>
+          <p>Primer periodo anual para capacitar al equipo según su función y documentar sus resultados.</p>
+        </li>
+        <li>
+          <span>Durante 2028</span>
+          <h3>Auditoría anual</h3>
+          <p>Primer periodo general de revisión. Para empresas que inician operaciones aplica una regla específica.</p>
+        </li>
+      </ol>
+      <div class="fuentes">Consulta los plazos aplicables en el <a href="https://dof.gob.mx/nota_detalle_popup.php?codigo=5795797" target="_blank" rel="noopener noreferrer">Acuerdo 115/2026 del DOF</a> y el <a href="https://sppld.sat.gob.mx/pld/interiores/marco.html" target="_blank" rel="noopener noreferrer">marco normativo del SAT</a>.</div>
+    </div>
+  </section>
+
+  <!-- ==================== Implementación ==================== -->
+  <section class="integracion" id="implementacion" aria-labelledby="titulo-implementacion">
+    <div class="ancho-pld">
       <div>
-        <p class="x-eyebrow">AUTOEVALUACIÓN ANUAL</p>
-        <h2 class="x-h2">Identifica qué evaluar.<br><span class="x-h-accent">Demuestra lo que haces.</span></h2>
-        <p>Responde sobre tu empresa y tu operación. Obtén tu lista de controles y documenta cada uno con su evidencia.</p>
-        <ul class="x-checklist x-checklist--light p-list">
-          <li>Se repite cada año, con versiones y comparativo.</li>
-          <li>Dirección revisa y aprueba la evaluación.</li>
-          <li>Carga la matriz de tu organización y aplica sus reglas a cada operación.</li>
-        </ul>
-        <a class="x-btn x-btn--outline" href="#demo">Conoce la autoevaluación <svg><use href="#i-arrow-up-right"/></svg></a>
+        <div class="etiqueta">Implementación</div>
+        <h2 class="titulo-pld" id="titulo-implementacion">¿Ya tienes expedientes, un ERP o un despacho?</h2>
+        <p>Xternall lleva su experiencia en <a href="https://xternall.com/repse-y-cumplimiento/" target="_blank" rel="noopener noreferrer">cumplimiento REPSE</a> a la prevención de lavado de dinero. Empezamos por revisar cómo trabajas hoy.</p>
       </div>
-      <div class="b-snap">
-        <div class="b-snap__head"><span><b>Autoevaluación</b></span><span>Datos de ejemplo</span></div>
-        <div class="b-snap__tabs" aria-label="Etapas">
-          <span class="p-stage">Tu empresa</span><span class="p-stage">Cómo operas</span><span class="p-stage">Tus riesgos</span><span class="p-stage">Tus controles</span>
-        </div>
-        <table><thead><tr><th>Semáforo de controles</th><th></th></tr></thead><tbody>
-          <tr><td>Cumple</td><td class="b-snap__n b-snap__n--ok">14</td></tr>
-          <tr><td>Parcial</td><td class="b-snap__n b-snap__n--pending">4</td></tr>
-          <tr><td>Falta</td><td class="b-snap__n b-snap__n--bad">2</td></tr>
-        </tbody></table>
-        <div class="p-thermo">
-          <small>Termómetro de riesgo residual</small>
-          <div class="p-thermo__scale"><span>Bajo</span><span class="is-on">Medio</span><span>Alto</span></div>
-        </div>
+      <ul>
+        <li><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-cable"/></svg>
+          <div>
+            <h3>Archivos e integraciones</h3>
+            <p>Revisamos una muestra sin datos personales para definir qué importar y si conviene conectar tu ERP.</p>
+          </div>
+        </li>
+        <li><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-shield-check"/></svg>
+          <div>
+            <h3>Acceso y resguardo</h3>
+            <p>Definimos quién necesita consultar cada expediente, cómo se separan las empresas y qué plazos de conservación aplican.</p>
+          </div>
+        </li>
+        <li><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-handshake"/></svg>
+          <div>
+            <h3>Trabajo con tu asesor</h3>
+            <p>Tu equipo puede preparar la evidencia para su propio despacho o solicitar apoyo a un aliado de Xternall.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==================== Preguntas frecuentes ====================
+       data-tema: 1 = primer tema de la lista, 2 = segundo… · data-clave: aparece en "Preguntas clave", en ese orden.
+       Las que no son clave empiezan con hidden; js/landing.js las muestra por tema o al buscar. -->
+  <section class="faq bloque-pld" id="preguntas" aria-labelledby="titulo-faq">
+    <div class="faq-ancho">
+      <h2 class="titulo-pld" id="titulo-faq">Preguntas <span>frecuentes</span></h2>
+      <div class="faq-busqueda">
+        <svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-search"/></svg>
+        <input type="search" aria-label="Buscar en todas las preguntas" placeholder="Buscar en todas las preguntas">
+        <button type="button" aria-label="Limpiar búsqueda" hidden><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="faq-columnas">
+        <nav class="faq-temas" aria-label="Filtrar por tema">
+          <button type="button" aria-pressed="true"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-circle-question-mark"/></svg>Preguntas clave</button>
+          <button type="button" aria-pressed="false"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-badge-check"/></svg>Mis obligaciones</button>
+          <button type="button" aria-pressed="false"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-users-round"/></svg>Clientes y riesgo</button>
+          <button type="button" aria-pressed="false"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-calendar-clock"/></svg>Avisos y plazos</button>
+          <button type="button" aria-pressed="false"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-briefcase-business"/></svg>Personal y auditoría</button>
+          <button type="button" aria-pressed="false"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-building-2"/></svg>Xternall PLD</button>
+          <button type="button" aria-pressed="false"><svg class="ico" width="19" height="19" aria-hidden="true"><use href="#i-file-text"/></svg>Contratación</button>
+        </nav>
+        <section class="faq-grupo" aria-label="Preguntas y respuestas">
+          <h2 aria-live="polite">Preguntas clave</h2>
+          <p class="faq-vacia" hidden>Prueba con otro término o <button type="button">vuelve a las preguntas</button>.</p>
+          <div class="faq-lista">
+            <!-- Mis obligaciones -->
+            <details name="pregunta" data-tema="1" data-clave="1">
+              <summary><span>¿Cómo sé si mi actividad es vulnerable?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Lo que cuenta es la operación que realizas, el papel de tu empresa y, en ciertos casos, el monto. Por ejemplo, vender vehículos y prestar servicios de blindaje son actividades distintas. Consulta los supuestos del artículo 17 de la Ley Antilavado.</p>
+            </details>
+            <details name="pregunta" data-tema="1" hidden>
+              <summary><span>¿Qué obligaciones me corresponden?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Primero identifica tu actividad y revisa si debes inscribirte en el padrón. Después determina qué datos pedir, qué operaciones monitorear y cuándo presentar avisos. También hay obligaciones internas, como evaluar riesgos, documentar políticas y capacitar al equipo.</p>
+            </details>
+            <details name="pregunta" data-tema="1" hidden>
+              <summary><span>¿Qué cambió con la reforma?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Además de identificar al cliente, debes poder explicar el riesgo de tu negocio y de cada cliente. La reforma refuerza la identificación del Beneficiario Controlador e incorpora procedimientos de selección de personal, capacitación, monitoreo automatizado y auditorías.</p>
+            </details>
+            <details name="pregunta" data-tema="1" hidden>
+              <summary><span>¿Todas las obligaciones entran en vigor al mismo tiempo?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Las Reglas cambiaron el 30 de noviembre de 2026, con plazos específicos. Por ejemplo, los nuevos procedimientos de selección aplican desde marzo de 2027 y los mecanismos automatizados deben estar listos a más tardar el 1 de junio de 2027.</p>
+            </details>
+            <details name="pregunta" data-tema="1" hidden>
+              <summary><span>¿Quién debe registrar a un responsable de cumplimiento?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Las personas morales, fideicomisos y otras figuras jurídicas que realizan actividades vulnerables deben designarlo y mantener vigente el nombramiento. La persona designada debe aceptarlo en el portal oficial. Registrar su nombre en un sistema interno es solo parte del proceso.</p>
+            </details>
+            <details name="pregunta" data-tema="1" hidden>
+              <summary><span>¿Qué pasa si mi cliente se niega a entregar los datos obligatorios?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Debes abstenerte de realizar la operación. Conviene dejar constancia de qué solicitaste y qué se negó a entregar. Si además existen indicios de lavado, evalúa el aviso de 24 horas.</p>
+            </details>
+            <details name="pregunta" data-tema="1" data-clave="5">
+              <summary><span>¿Cuánto tiempo debo conservar la documentación?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Como regla general, al menos 10 años desde cada operación. Conserva el expediente, los documentos de soporte y el análisis que permita reconstruir lo ocurrido. Hay reglas específicas para comercio exterior y para documentos sujetos a un recurso o juicio.</p>
+            </details>
+            <details name="pregunta" data-tema="1" hidden>
+              <summary><span>¿Usar Xternall garantiza el cumplimiento?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Xternall organiza los controles y la evidencia. Tu empresa sigue a cargo de verificar la información, resolver las alertas y presentar los avisos que correspondan. En la demo puedes revisar qué cubre cada módulo y qué tareas quedan en tu equipo.</p>
+            </details>
+
+            <!-- Clientes y riesgo -->
+            <details name="pregunta" data-tema="2" hidden>
+              <summary><span>¿Qué documentos debo pedir a mi cliente?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>El expediente cambia según se trate de una persona física, empresa o fideicomiso. Para una empresa, por ejemplo, revisa el acta constitutiva, los poderes, la identificación del representante y la documentación del Beneficiario Controlador.</p>
+            </details>
+            <details name="pregunta" data-tema="2" data-clave="2">
+              <summary><span>¿Qué diferencia hay entre KYC y Beneficiario Controlador?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>El KYC te permite saber quién es tu cliente, a qué se dedica y cómo espera operar. Si tu cliente es una empresa, identificar al Beneficiario Controlador implica llegar a las personas físicas que la controlan o reciben el beneficio final.</p>
+            </details>
+            <details name="pregunta" data-tema="2" hidden>
+              <summary><span>¿Cómo identifico al Beneficiario Controlador de una empresa?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Revisa las actas, la participación de los socios, los derechos de voto y los acuerdos de control. Si un socio es otra empresa, continúa hasta identificar a las personas físicas que tienen el control o se benefician. El representante legal puede ser alguien distinto.</p>
+            </details>
+            <details name="pregunta" data-tema="2" hidden>
+              <summary><span>¿Qué es una PEP?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Es una persona políticamente expuesta por las funciones públicas destacadas que desempeña o ha desempeñado, en México o en el extranjero. Esa condición exige atención especial al evaluar su riesgo.</p>
+            </details>
+            <details name="pregunta" data-tema="2" hidden>
+              <summary><span>¿Puedo operar con una PEP?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Sí. Evalúa el riesgo y aplica seguimiento reforzado. Con las nuevas reglas de clasificación, una PEP extranjera se considera de alto riesgo. Si tu empresa opera con una PEP de riesgo alto, documenta la aprobación del directivo correspondiente.</p>
+            </details>
+            <details name="pregunta" data-tema="2" hidden>
+              <summary><span>¿Cómo se calcula el riesgo de un cliente?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Se consideran su actividad, ubicación, origen de recursos y forma de operar. Una compra que se aleja de su comportamiento habitual puede requerir una revisión. La clasificación debe seguir la metodología que tu empresa documentó en su manual.</p>
+            </details>
+            <details name="pregunta" data-tema="2" hidden>
+              <summary><span>¿Qué es el perfil transaccional?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Describe cuánto, cómo y con qué frecuencia esperas que opere un cliente. Si suele comprar un vehículo al año y ahora quiere adquirir cinco en un mes, el cambio amerita una revisión.</p>
+            </details>
+            <details name="pregunta" data-tema="2" hidden>
+              <summary><span>¿Cada cuándo reviso los expedientes?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Durante una relación de negocios, verifica al menos una vez al año que el expediente siga completo y actualizado. Los cambios relevantes pueden requerir una revisión antes. Las nuevas reglas prevén además revisar el riesgo al menos cada seis meses y con mayor frecuencia a mayor riesgo.</p>
+            </details>
+            <details name="pregunta" data-tema="2" hidden>
+              <summary><span>¿Para qué sirve el Enfoque Basado en Riesgos (EBR)?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>El EBR identifica en qué actividades, canales, zonas y tipos de clientes se concentra el riesgo de tu empresa. Con esa información decides dónde reforzar controles y documentas por qué. También sirve de base para evaluar a cada cliente.</p>
+            </details>
+
+            <!-- Avisos y plazos -->
+            <details name="pregunta" data-tema="3" hidden>
+              <summary><span>¿Cuándo debo presentar un aviso ordinario?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Por regla general, a más tardar el día 17 del mes siguiente al de la operación que genera el aviso. La fecha que cuenta depende de tu actividad. Por ejemplo, en la venta de vehículos importa cuándo se liquida la operación.</p>
+            </details>
+            <details name="pregunta" data-tema="3" hidden>
+              <summary><span>¿Y si no tuve operaciones que reportar?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Si estás obligado a informar y ese mes no hubo operaciones objeto de aviso, presenta el informe en ceros. Si solo realizaste ciertas operaciones dentro de tu grupo empresarial, puede corresponder un informe especial.</p>
+            </details>
+            <details name="pregunta" data-tema="3" data-clave="4">
+              <summary><span>¿Cuándo aplica el aviso de 24 horas?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Cuando surge una sospecha o conoces hechos o indicios de que los recursos podrían estar vinculados con lavado de dinero. Puede aplicar aunque el cliente desista o el monto sea inferior al umbral ordinario. Hay supuestos específicos para personas incluidas en listas oficiales.</p>
+            </details>
+            <details name="pregunta" data-tema="3" hidden>
+              <summary><span>¿Cuándo empiezan a contar las 24 horas?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Desde que surge la sospecha o se conocen los hechos o indicios relevantes. Registra la fecha y la hora, avisa de inmediato al responsable por un canal confidencial y evita esperar al cierre del mes.</p>
+            </details>
+            <details name="pregunta" data-tema="3" data-clave="3">
+              <summary><span>¿Cómo se acumulan las operaciones?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Se agrupan por cliente y tipo de operación durante un periodo de hasta seis meses. Se consideran las que cumplen el supuesto de identificación. Si la suma alcanza el umbral de aviso antes, la obligación se genera en ese momento.</p>
+            </details>
+            <details name="pregunta" data-tema="3" hidden>
+              <summary><span>¿El límite de efectivo es igual al umbral de aviso?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Son controles distintos. El primero restringe el uso de efectivo y metales preciosos. El segundo determina cuándo informar a la autoridad. Por ejemplo, una transferencia puede generar un aviso aunque no se haya recibido efectivo.</p>
+            </details>
+            <details name="pregunta" data-tema="3" hidden>
+              <summary><span>¿Xternall genera el archivo para el SAT?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Sí. Para las actividades compatibles, Xternall prepara el XML con los datos del expediente y de la operación. Tu equipo revisa el archivo, lo presenta por el canal oficial y guarda el acuse. Algunas actividades tienen canales específicos.</p>
+            </details>
+            <details name="pregunta" data-tema="3" hidden>
+              <summary><span>¿Cómo atiendo un requerimiento del SAT o la UIF?<small>Próximamente</small></span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Podrás registrar el oficio, asignar a un responsable y controlar el vencimiento. El módulo te ayudará a reunir los documentos solicitados y conservar la respuesta y el acuse. Tu empresa seguirá atendiendo el requerimiento por el canal oficial.</p>
+            </details>
+
+            <!-- Personal y auditoría -->
+            <details name="pregunta" data-tema="4" hidden>
+              <summary><span>¿Qué incluye el Manual de Políticas Internas?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Define quién es responsable de cada tarea, cómo se identifica a los clientes, cómo se evalúa el riesgo y qué hacer ante una alerta. Debe reflejar la operación real de tu empresa y orientar a tu equipo en sus decisiones.</p>
+            </details>
+            <details name="pregunta" data-tema="4" hidden>
+              <summary><span>¿Qué incluye la selección de personal para PLD?<small>Próximamente</small></span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Podrás definir los requisitos de cada puesto, documentar cómo revisaste la capacidad técnica, experiencia y honorabilidad del nuevo ingreso y guardar su declaración firmada. También podrás dar seguimiento a las medidas que adoptes si deja de cumplir los requisitos.</p>
+            </details>
+            <details name="pregunta" data-tema="4" hidden>
+              <summary><span>¿Desde cuándo aplica el procedimiento de selección?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Aplica a las nuevas contrataciones a partir del 1 de marzo de 2027. Conviene preparar con Recursos Humanos los criterios por puesto, la declaración que se debe firmar y el procedimiento para documentar la revisión.</p>
+            </details>
+            <details name="pregunta" data-tema="4" hidden>
+              <summary><span>¿Quién debe capacitarse?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Incluye al órgano de administración, directivos, funcionarios y responsable de cumplimiento. También al personal que atiende al público, identifica a los clientes, envía avisos o realiza auditorías. Los contenidos deben adaptarse a cada función.</p>
+            </details>
+            <details name="pregunta" data-tema="4" hidden>
+              <summary><span>¿Cada cuándo se capacita al equipo?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Al menos una vez al año. Quienes atienden al público o administran recursos también deben capacitarse antes de empezar esas funciones o al iniciarlas. El primer periodo anual previsto en las nuevas Reglas es 2027.</p>
+            </details>
+            <details name="pregunta" data-tema="4" hidden>
+              <summary><span>¿Qué evidencia debo guardar de la capacitación?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Conserva durante al menos 10 años el programa, los materiales, las listas de asistencia, las evaluaciones y las constancias. Así puedes demostrar qué aprendió cada persona y qué seguimiento recibió si no aprobó.</p>
+            </details>
+            <details name="pregunta" data-tema="4" data-clave="6">
+              <summary><span>¿Quién realiza las revisiones y auditorías?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Puedes trabajar con tu despacho o con un aliado de Xternall. El despacho puede revisar tu operación cada mes. Para el dictamen anual hay que confirmar que el auditor esté calificado y que sus servicios previos no generen un conflicto de interés.</p>
+            </details>
+            <details name="pregunta" data-tema="4" hidden>
+              <summary><span>¿La revisión mensual es obligatoria?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>La revisión mensual con un despacho es opcional. Sirve para detectar expedientes incompletos, avisos pendientes o alertas sin resolver. La auditoría anual y las obligaciones de presentar avisos e informes se atienden por separado.</p>
+            </details>
+            <details name="pregunta" data-tema="4" hidden>
+              <summary><span>¿Cuándo necesito una auditoría externa?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Si el riesgo de tu empresa es alto, necesitas un auditor externo independiente con certificación vigente de la UIF y los demás requisitos aplicables. Con riesgo bajo o medio puedes usar un área interna independiente que cumpla los requisitos, o contratar a un externo.</p>
+            </details>
+            <details name="pregunta" data-tema="4" hidden>
+              <summary><span>¿Cuál es el primer periodo de auditoría anual?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>En general, la primera revisión abarca de enero a diciembre de 2028 y el dictamen se entrega a más tardar el último día hábil de marzo de 2029. Hay una regla especial para el primer año de operaciones.</p>
+            </details>
+
+            <!-- Xternall PLD -->
+            <details name="pregunta" data-tema="5" hidden>
+              <summary><span>¿Puedo trabajar con mi despacho actual?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Sí. Puedes conservar a tu asesor y definir qué expedientes y evidencias necesita revisar. En la demo te mostramos cómo organizar la información para que tu equipo y el despacho den seguimiento a los mismos pendientes.</p>
+            </details>
+            <details name="pregunta" data-tema="5" hidden>
+              <summary><span>¿Puedo gestionar varias razones sociales y sucursales?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Sí. Puedes organizar el cumplimiento por empresa y sucursal. Por ejemplo, para revisar la actividad de un cliente se pueden reunir sus operaciones en distintas sucursales de una misma empresa, manteniendo separadas las obligaciones de cada razón social.</p>
+            </details>
+            <details name="pregunta" data-tema="5" hidden>
+              <summary><span>¿Qué puede monitorear Xternall?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Puedes revisar coincidencias en listas, cambios en el comportamiento del cliente, montos acumulados y formas de pago. Cuando una operación requiere atención, tu equipo puede analizarla y documentar qué decidió y por qué.</p>
+            </details>
+            <details name="pregunta" data-tema="5" hidden>
+              <summary><span>¿Cómo demuestro lo que hizo mi equipo?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>El expediente reúne documentos del cliente, evaluaciones, operaciones, decisiones y acuses. Así puedes reconstruir qué se revisó y mostrar la evidencia correspondiente a tu responsable de cumplimiento o al auditor.</p>
+            </details>
+            <details name="pregunta" data-tema="5" hidden>
+              <summary><span>¿Puedo migrar mis expedientes?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Para determinarlo, revisamos la estructura de tus archivos, los identificadores de clientes y la relación con las operaciones. Con una muestra sin datos personales se puede definir qué importar y qué información habría que completar.</p>
+            </details>
+            <details name="pregunta" data-tema="5" hidden>
+              <summary><span>¿Necesito conectar mi ERP?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Depende de tu volumen de operaciones y de dónde registres las ventas y los pagos. En la demo revisamos si conviene partir de tus archivos o evaluar una integración con tu ERP para evitar capturas duplicadas.</p>
+            </details>
+            <details name="pregunta" data-tema="5" hidden>
+              <summary><span>¿Qué puedo revisar sobre la seguridad de mis datos?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Pide que en la demo se revisen los permisos por usuario, la separación entre empresas, el resguardo de los expedientes y el acceso de asesores externos. Confirma en tu propuesta qué controles cubren tus requisitos internos.</p>
+            </details>
+            <details name="pregunta" data-tema="5" hidden>
+              <summary><span>¿Qué se revisa cuando cambia la ley?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Hay que identificar qué actividades afecta la modificación y desde qué fecha. Después se revisan los datos del expediente, los umbrales, las alertas y los formatos de aviso. En la demo podemos revisar las reglas que corresponden a tu operación.</p>
+            </details>
+
+            <!-- Contratación -->
+            <details name="pregunta" data-tema="6" data-clave="7">
+              <summary><span>¿Puedo contratar solo algunos módulos?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Sí. Si ya cuentas con un manual o haces tu evaluación de riesgos con un despacho, puedes concentrarte en los procesos que quieres resolver. En la demo revisamos qué módulos complementan lo que ya tienes.</p>
+            </details>
+            <details name="pregunta" data-tema="6" hidden>
+              <summary><span>¿Cuánto cuesta Xternall PLD?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>La cotización considera las razones sociales, el volumen de operaciones y los módulos elegidos. Para estimarla nos ayuda saber cuántos clientes revisas al mes y qué actividades vulnerables realizas.</p>
+            </details>
+            <details name="pregunta" data-tema="6" hidden>
+              <summary><span>¿Cómo se cobra por razón social?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>La propuesta desglosa el alcance por RFC. Si manejas varias empresas, revisamos qué actividad realiza cada una, cuántas operaciones procesa y qué módulos necesita.</p>
+            </details>
+            <details name="pregunta" data-tema="6" hidden>
+              <summary><span>¿La implementación tiene un costo adicional?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Depende del alcance. Migrar expedientes históricos o conectar otros sistemas puede requerir trabajo adicional. La propuesta debe distinguir lo que incluye el servicio de los costos de arranque.</p>
+            </details>
+            <details name="pregunta" data-tema="6" hidden>
+              <summary><span>¿Qué incluye el soporte?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Los canales de atención, horarios y tiempos de respuesta se especifican en tu propuesta. Si necesitas apoyo para varias sucursales, usuarios o despachos, podemos revisarlo desde la demo.</p>
+            </details>
+            <details name="pregunta" data-tema="6" hidden>
+              <summary><span>¿Cuánto tiempo toma empezar?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>El plazo depende de los módulos, la calidad de tus datos y las integraciones. Primero se revisa una operación de ejemplo. Con eso podemos definir qué configurar, qué información importar y cuándo capacitar al equipo.</p>
+            </details>
+            <details name="pregunta" data-tema="6" hidden>
+              <summary><span>¿Qué pasa con mis datos si cancelo?</span><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>El contrato define cómo se entregan los expedientes, en qué formato y durante cuánto tiempo estarán disponibles. Antes de cancelar, confirma que tendrás una copia utilizable para cumplir tus plazos de conservación.</p>
+            </details>
+          </div>
+        </section>
       </div>
     </div>
   </section>
 
-  <!-- BLOQUE: folder + actions-dark (expediente del cliente) -->
-  <section class="x-section x-section--dark x-section--curved" id="expediente">
-    <div class="x-container b-evidence-split x-on-dark">
-      <div class="b-folder">
-        <span class="b-folder__tab">EXPEDIENTE DEL CLIENTE</span>
-        <div class="b-folder__card">
-          <div class="b-folder__head">
-            <span class="x-icon"><svg><use href="#i-folder"/></svg></span>
-            <div><small>CLIENTE · EJEMPLO</small><h3>A, S.A. de C.V.</h3></div>
-          </div>
-          <div class="b-file"><span class="b-file__type"><svg class="x-ico"><use href="#i-users"/></svg></span><div><strong>Quién está detrás</strong><small>Ruta de propiedad, cálculo, regla aplicada y revisión humana.</small></div><svg class="x-ico p-ok"><use href="#i-check-circle"/></svg></div>
-          <div class="b-file"><span class="b-file__type"><svg class="x-ico"><use href="#i-search"/></svg></span><div><strong>PEP y listas</strong><small>Persona consultada, fuente y versión de la lista, fecha y resultado.</small></div><svg class="x-ico p-ok"><use href="#i-check-circle"/></svg></div>
-          <div class="b-file"><span class="b-file__type"><svg class="x-ico"><use href="#i-shield"/></svg></span><div><strong>Decisión</strong><small>Recomendación, decisión tomada, motivo y responsable.</small></div><svg class="x-ico p-ok"><use href="#i-check-circle"/></svg></div>
-          <div class="b-file"><span class="b-file__type"><svg class="x-ico"><use href="#i-clipboard"/></svg></span><div><strong>Controles</strong><small>Evidencia de cada control de tu autoevaluación.</small></div><svg class="x-ico p-ok"><use href="#i-check-circle"/></svg></div>
-          <p class="b-folder__foot"><svg class="x-ico"><use href="#i-check-circle"/></svg>Vista ilustrativa · Datos de ejemplo</p>
-        </div>
-      </div>
+  <!-- ==================== Cierre y revisión rápida ==================== -->
+  <section class="cierre" aria-labelledby="titulo-cierre">
+    <div class="ancho-pld">
       <div>
-        <h2 class="x-h2">Cuando pidan evidencia,<br><span class="x-h-accent">tenla lista.</span></h2>
-        <p>Cada consulta y cada decisión quedan registradas con su fuente, su fecha y su responsable.</p>
-        <div class="b-actions">
-          <div class="b-action"><span class="x-icon"><svg><use href="#i-lock"/></svg></span><div><h3>Auditoría consulta la evidencia con acceso de solo lectura.</h3></div><svg class="x-ico"><use href="#i-check"/></svg></div>
-        </div>
+        <div class="etiqueta">Demo personalizada</div>
+        <h2 class="titulo-pld" id="titulo-cierre">Ve cómo aplicar Xternall PLD <span>en tu empresa.</span></h2>
+        <p>Revisemos un ejemplo de tu actividad, los controles que ya tienes y qué módulos te ayudarían a cubrir los pendientes.</p>
+      </div>
+      <div class="llamadas">
+        <a class="accion" href="#demo">Solicitar una demo personalizada</a>
+        <button class="revision" type="button"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-list-checks"/></svg>Revisar mi preparación</button>
       </div>
     </div>
-  </section>
-
-  <!-- BLOQUE: evidence-split (valor, con imagen) + strip de perfiles -->
-  <section class="x-section">
-    <div class="x-container">
-      <div class="b-evidence-split">
-        <div class="b-evidence-split__media p-media">
-          <img src="assets/direccion-auditoria.webp?v=2" alt="Un director general y una auditora revisan juntos el expediente de cumplimiento en una laptop" width="1040" height="1291" loading="lazy">
+    <dialog closedby="any" aria-labelledby="revision-titulo">
+      <div class="cuestionario">
+        <button class="cerrar" type="button" aria-label="Cerrar revisión"><svg class="ico" width="21" height="21" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <h2 id="revision-titulo">¿Qué tienes cubierto?</h2>
+        <p>Marca lo que ya puedes demostrar. Esta guía es orientativa y tus respuestas se quedan en esta página.</p>
+        <label><input type="checkbox"><span><b>Empresa y responsables</b>Conozco las actividades que debo registrar y quién responde por cada obligación.</span></label>
+        <label><input type="checkbox"><span><b>Riesgos y políticas</b>Tengo una evaluación de riesgos y un manual que reflejan mi operación.</span></label>
+        <label><input type="checkbox"><span><b>Clientes y beneficiarios</b>Mi equipo sabe a quién identificar y qué documentos solicitar.</span></label>
+        <label><input type="checkbox"><span><b>Operaciones y alertas</b>Revisamos el perfil del cliente, montos acumulados y formas de pago.</span></label>
+        <label><input type="checkbox"><span><b>Avisos e informes</b>Controlamos los plazos ordinarios y de 24 horas y conservamos los acuses.</span></label>
+        <label><input type="checkbox"><span><b>Personal y evidencia</b>Documentamos los procedimientos de selección y capacitación y podemos demostrar lo que revisamos.</span></label>
+        <div class="saldo" aria-live="polite">
+          <b>0 de 6 áreas marcadas</b>
+          <p>Al marcar un área verás cuáles te quedan por revisar.</p>
         </div>
-        <div>
-          <p class="x-eyebrow">EL CRITERIO SIGUE SIENDO TUYO</p>
-          <h2 class="x-h2">Xternall no decide<br><span class="x-h-accent">quién lava dinero.</span></h2>
-          <p>Detecta cuándo algo no cuadra con lo esperado y lo convierte en una alerta, un caso de revisión o una obligación por atender.</p>
-          <div class="p-pillars">
-            <div class="p-pillar"><span class="x-icon"><svg><use href="#i-eye"/></svg></span><div><h3 class="x-title-card">Claridad para revisar</h3><p>Ve la red completa del cliente y los factores de su riesgo.</p></div></div>
-            <div class="p-pillar"><span class="x-icon"><svg><use href="#i-file-check"/></svg></span><div><h3 class="x-title-card">Fundamento para decidir</h3><p>Cada recomendación muestra la regla que la sostiene.</p></div></div>
-            <div class="p-pillar"><span class="x-icon"><svg><use href="#i-folder"/></svg></span><div><h3 class="x-title-card">Evidencia para demostrar</h3><p>Conserva lo que revisaste y lo que decidiste.</p></div></div>
-          </div>
-        </div>
-      </div>
-      <div class="b-strip p-strip-inline">
-        <span>Cada perfil con su propia vista</span>
-        <div class="b-strip__items">
-          <span><svg class="x-ico"><use href="#i-store"/></svg>Ventas</span>
-          <span><svg class="x-ico"><use href="#i-shield"/></svg>Cumplimiento</span>
-          <span><svg class="x-ico"><use href="#i-layout"/></svg>Dirección</span>
-          <span><svg class="x-ico"><use href="#i-lock"/></svg>Auditoría</span>
+        <div class="fin-revision">
+          <a class="accion" href="#demo">Revisarlo en una demo</a>
+          <button type="button">Reiniciar</button>
         </div>
       </div>
-    </div>
+    </dialog>
   </section>
-
-  <!-- BLOQUE: steps (tu actividad) -->
-  <section class="x-section x-section--ice-diag x-section--curved" id="actividades">
-    <div class="x-container">
-      <div class="x-split-head">
-        <div>
-          <p class="x-eyebrow">UNA BASE COMÚN. TU PROPIO CONTEXTO.</p>
-          <h2 class="x-h2">Cada actividad<br><span class="x-h-accent">tiene sus propias reglas.</span></h2>
-        </div>
-        <p>Lo que debes revisar depende de tu actividad y sus condiciones. Xternall combina una base común con preguntas que se adaptan a tu giro.</p>
-      </div>
-      <div class="b-steps">
-        <article class="x-card b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-building"/></svg></span></div><h3 class="x-title-card">Inmuebles</h3><p>Constructoras, desarrolladoras, intermediarios y arrendadores.</p></article>
-        <article class="x-card b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-gem"/></svg></span></div><h3 class="x-title-card">Bienes de alto valor</h3><p>Joyerías, relojerías, galerías, subastadoras, agencias de vehículos y blindadoras.</p></article>
-        <article class="x-card b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-card"/></svg></span></div><h3 class="x-title-card">Crédito y medios de pago</h3><p>Prestamistas, casas de empeño, tarjetas, cheques de viajero y activos virtuales.</p></article>
-        <article class="x-card b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-briefcase"/></svg></span></div><h3 class="x-title-card">Servicios profesionales</h3><p>Abogados, contadores, notarios y corredores públicos.</p></article>
-        <article class="x-card b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-truck"/></svg></span></div><h3 class="x-title-card">Logística y custodia</h3><p>Traslado o custodia de dinero y valores, y agencias aduanales.</p></article>
-        <article class="x-card b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-gift"/></svg></span></div><h3 class="x-title-card">Juegos y donativos</h3><p>Casinos, apuestas, sorteos y organizaciones que reciben donativos.</p></article>
-      </div>
-      <p class="p-center-cta"><a class="x-btn x-btn--primary" href="#demo">Conocerlo para mi actividad</a></p>
-    </div>
-  </section>
-
-  <!-- BLOQUE: faq -->
-  <section class="x-section x-section--soft x-section--curved" id="preguntas">
-    <div class="x-container b-faq">
-      <div class="b-faq__intro">
-        <p class="x-eyebrow">RESOLVAMOS LO ESENCIAL</p>
-        <h2 class="x-h2">Antes de tu<br><span class="x-h-accent">próxima operación.</span></h2>
-        <p>La demo también es para revisar tu actividad y los casos particulares de tu empresa.</p>
-        <a class="x-btn x-btn--outline" href="#demo">Hablemos de tu operación <svg><use href="#i-arrow-up-right"/></svg></a>
-      </div>
-      <div class="x-faq">
-        <details><summary>¿Para quién está pensado Xternall PLD?</summary><div class="x-faq__body">Para empresas con actividades vulnerables: inmobiliarias, joyerías, agencias de autos, casinos, casas de empeño, notarías, transportadoras de valores, organizaciones que reciben donativos y otras. En la demo revisamos tu actividad y lo que aplica a tu empresa.</div></details>
-        <details><summary>¿Xternall decide si se hace la operación?</summary><div class="x-faq__body">No. Xternall detecta, alerta, recomienda y documenta. Tu organización decide si continúa, y la plataforma registra la decisión, el motivo y el responsable.</div></details>
-        <details><summary>¿Qué necesito para revisar una operación?</summary><div class="x-faq__body">La cotización, en PDF, imagen o Excel, o capturada en pantalla. Xternall lee los datos, tú los confirmas y con el RFC encuentra o da de alta al cliente.</div></details>
-        <details><summary>¿Hasta dónde revisa quién está detrás?</summary><div class="x-faq__body">Sin tope de niveles, hasta llegar a la persona física que controla al cliente. La IA propone los socios a partir del acta y una persona confirma cada conclusión.</div></details>
-        <details><summary>¿Mi equipo de ventas ve las alertas?</summary><div class="x-faq__body">No. Quien vende ve un estado neutro de la cotización; el motivo de una alerta y los avisos solo los ve cumplimiento.</div></details>
-        <details><summary>¿Xternall presenta los avisos ante la autoridad?</summary><div class="x-faq__body">No. Te indica si aplica un aviso y su plazo, permite la segunda revisión de Dirección y registra la presentación con su acuse. La presentación se hace fuera de Xternall.</div></details>
-        <details><summary>¿Se conecta con mis sistemas?</summary><div class="x-faq__body">Puedes empezar subiendo tus cotizaciones, sin integraciones. En la demo revisamos qué conexiones requiere tu operación.</div></details>
-        <details><summary>¿Usar Xternall garantiza el cumplimiento?</summary><div class="x-faq__body">Xternall te ayuda a conocer a tus clientes, evaluar su riesgo y conservar la evidencia. El cumplimiento también depende de tus políticas, tus decisiones y las reglas que aplican a tu actividad.</div></details>
-      </div>
-    </div>
-  </section>
-
-  <!-- BLOQUE: closing -->
-  <section class="x-section--blue x-section--curved b-closing">
-    <div class="x-container x-on-dark">
-      <span class="x-icon"><svg><use href="#i-calendar"/></svg></span>
-      <p class="x-eyebrow">DA EL SIGUIENTE PASO</p>
-      <h2 class="x-h2">¿Sabes quién está detrás<br>de tu próximo cliente?</h2>
-      <p class="x-lead">Conoce cómo revisar cada operación y conservar su evidencia en un mismo lugar.</p>
-      <a class="x-btn x-btn--white" href="#demo">Quiero ver una demo <svg><use href="#i-arrow-up-right"/></svg></a>
-      <p class="b-closing__note">Una conversación sobre tu actividad.</p>
-    </div>
-  </section>
-
 </main>
 
-<!-- BLOQUE: footer (homologado con xternall.com, versión sencilla) -->
-<footer class="b-footer">
-  <div class="b-footer__top">
-    <div class="x-container b-footer__top-inner">
-      <a class="b-footer__logo x-logo" href="#inicio" aria-label="Xternall PLD, inicio"><img src="assets/xternall-logo.svg" alt="Xternall" width="188" height="39"><span class="x-logo__tag">PLD</span></a>
-      <span class="b-footer__product">Riesgo explicado. Decisiones con respaldo.<br><a class="x-link" href="mailto:ventas@xternall.com">ventas@xternall.com <svg class="x-ico"><use href="#i-arrow-up-right"/></svg></a></span>
-      <ul class="b-footer__social">
-        <li><a href="https://www.linkedin.com/company/xternall/" target="_blank" rel="noopener" title="Seguir en LinkedIn" aria-label="Seguir en LinkedIn"><svg><use href="#i-linkedin"/></svg></a></li>
-        <li><a href="https://www.facebook.com/xternallmx" target="_blank" rel="noopener" title="Seguir en Facebook" aria-label="Seguir en Facebook"><svg><use href="#i-facebook"/></svg></a></li>
-        <li><a href="https://www.instagram.com/xternall_mx/?hl=es" target="_blank" rel="noopener" title="Seguir en Instagram" aria-label="Seguir en Instagram"><svg><use href="#i-instagram"/></svg></a></li>
-      </ul>
+<footer class="pie-final">
+  <div class="ancho-pld">
+    <div class="pie-linea">
+      <a class="logotipo" href="#inicio" aria-label="Xternall, volver al inicio">xternall<span>.</span></a>
+      <a href="mailto:ventas@xternall.com">ventas@xternall.com</a>
+      <a href="https://xternall.com/" target="_blank" rel="noopener noreferrer">Conoce Xternall</a>
+      <a href="https://xternall.com/aviso-de-privacidad/" target="_blank" rel="noopener noreferrer">Aviso de privacidad</a>
+      <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPIORPI.pdf" target="_blank" rel="noopener noreferrer">Ley Antilavado (LFPIORPI)</a>
     </div>
+    <p>Información general para México. El alcance de Xternall depende de los módulos contratados y de tu actividad. La empresa que realiza la actividad vulnerable conserva la responsabilidad de cumplir sus obligaciones.</p>
   </div>
-  <div class="b-footer__main">
-    <div class="x-container">
-      <div class="b-footer__bottom">
-        <div class="b-footer__legal">
-          <a href="https://xternall.com/aviso-de-privacidad/" target="_blank" rel="noopener">AVISO DE PRIVACIDAD</a>
-        </div>
-        <span>© 2026 Xternall.</span>
-        <a class="b-footer__tagline" href="https://xternall.com/" target="_blank" rel="noopener">Conoce Xternall ↗</a>
-      </div>
-
-      <!-- Versión móvil (≤767px): contacto + colapsables, como en xternall.com -->
-      <div class="b-footer__mobile">
-        <div class="b-footer__mcontact">
-          <h2 class="b-footer__title">Contacto</h2>
-          <a href="mailto:ventas@xternall.com"><svg><use href="#i-mail"/></svg>ventas@xternall.com</a>
-          <a href="tel:8185263220"><svg><use href="#i-phone"/></svg>81 8526 3220</a>
-        </div>
-        <details class="b-fold" data-slide="700">
-          <summary>Legales<svg class="b-fold__icon"><use href="#i-chevron-circle"/></svg></summary>
-          <div class="b-fold__body">
-            <a href="https://xternall.com/aviso-de-privacidad/" target="_blank" rel="noopener">AVISO DE PRIVACIDAD</a>
-            <p class="b-gti"><span>Grupo</span> <span class="b-gti__ti">TI</span> <span>México</span></p>
-          </div>
-        </details>
-      </div>
-    </div>
-  </div>
-  <div class="b-footer__copybar"><span>© 2026 Xternall.</span><span><a href="https://xternall.com/" target="_blank" rel="noopener">Conoce Xternall ↗</a></span></div>
 </footer>
-
-<script src="js/blocks.js" defer></script>
 </body>
 </html>
